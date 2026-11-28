@@ -5,7 +5,7 @@
 <p align="center"><b>A stock <a href="https://openvoiceos.org">OpenVoiceOS</a> voice assistant, running in your browser.</b><br>
 Phone, tablet, TV or a Raspberry Pi in kiosk mode – nothing to install.</p>
 
-<p align="center"><a href="https://app.emkay.ai/"><b>Open Emkay</b></a> · <a href="https://emkay.ai/">emkay.ai</a> · <a href="https://emkay.ai/home/">Emkay Home</a> · <a href="https://store.emkay.ai/">Skill store</a> · <a href="https://dev.emkay.ai/">Emkay Dev</a> · <a href="https://github.com/emkay-voice/emkay">Source</a> · <a href="https://huggingface.co/Emkay-Voice">Models</a></p>
+<p align="center"><a href="https://app.emkay.ai/"><b>Open Emkay</b></a> · <a href="https://emkay.ai/">emkay.ai</a> · <a href="https://emkay.ai/home/">Emkay Home</a> · <a href="https://store.emkay.ai/">Skill store</a> · <a href="https://dev.emkay.ai/">Emkay Dev</a> · <a href="https://blocks.emkay.ai/">Emkay Blocks</a> · <a href="https://github.com/emkay-voice/emkay">Source</a> · <a href="https://huggingface.co/Emkay-Voice">Models</a></p>
 
 ---
 
@@ -69,13 +69,39 @@ OpenVoiceOS.
 
 ### Emkay Dev – make a skill
 
+[Emkay Dev](https://dev.emkay.ai/) is two ways to make an OpenVoiceOS skill and hear Emkay answer it
+at once: **Emkay Blocks**, where you put blocks together like Scratch, and **Emkay Code**, the same
+in VS Code. A skill made in Blocks is real Python, and it opens in Code when you want more.
+Skills others have made are in the [gallery](https://dev.emkay.ai/gallery/).
+
 | Repository | What it is |
 |---|---|
-| [dev](https://github.com/emkay-voice/dev) | [dev.emkay.ai](https://dev.emkay.ai/): make an OpenVoiceOS skill in the browser and hear Emkay answer it, step by step |
-| [vscode-emkay](https://github.com/emkay-voice/vscode-emkay) | Emkay Dev for VS Code: Emkay next to your code, also in vscode.dev – new skill, run, test, add a language |
+| [dev](https://github.com/emkay-voice/dev) | [dev.emkay.ai](https://dev.emkay.ai/): how to make a skill, step by step, the gallery and the templates |
+| [blocks](https://github.com/emkay-voice/blocks) | Emkay Blocks, [blocks.emkay.ai](https://blocks.emkay.ai/): a skill from blocks – say, ask, show, listen, time and date, music, reading, settings, the house – with a teacher that explains each block, in twelve languages |
+| [code](https://github.com/emkay-voice/code) | Emkay Code: Emkay next to your code in VS Code, also in vscode.dev – new skill, run, test, add a language ([Marketplace](https://marketplace.visualstudio.com/items?itemName=emkay-voice.emkay-code) and [Open VSX](https://open-vsx.org/extension/emkay-voice/emkay-code)) |
 | [ovos-routing-judge](https://github.com/emkay-voice/ovos-routing-judge) | who took an utterance, and was it the right skill? – the judge behind Emkay Dev's and the store's tests |
 
-Templates, each in all of Emkay's languages – start from one in *Emkay: New skill*, or use it as a GitHub template:
+Made in Emkay Blocks – each example opens in Blocks, and is a template in Emkay Code too:
+
+| Repository | What it shows |
+|---|---|
+| [ovos-skill-christmas-countdown-example](https://github.com/emkay-voice/ovos-skill-christmas-countdown-example) | days until Christmas Eve – and Merry Christmas by itself on the day |
+| [ovos-skill-nice-to-meet-you-example](https://github.com/emkay-voice/ovos-skill-nice-to-meet-you-example) | asks your name and remembers it |
+| [ovos-skill-counter-example](https://github.com/emkay-voice/ovos-skill-counter-example) | a counter – a variable that stays between sentences |
+| [ovos-skill-dice-example](https://github.com/emkay-voice/ovos-skill-dice-example) | roll a dice – with a block of its own, made in Python |
+| [ovos-skill-egg-timer-example](https://github.com/emkay-voice/ovos-skill-egg-timer-example) | an egg timer that speaks when the eggs are done |
+| [ovos-skill-good-morning-example](https://github.com/emkay-voice/ovos-skill-good-morning-example) | good morning at seven on weekdays, with a setting in the control panel |
+| [ovos-skill-own-answers-example](https://github.com/emkay-voice/ovos-skill-own-answers-example) | your own answers to the house's questions |
+| [ovos-skill-number-quiz-example](https://github.com/emkay-voice/ovos-skill-number-quiz-example) | a quiz that waits for the answer and counts the points |
+| [ovos-skill-guess-the-number-example](https://github.com/emkay-voice/ovos-skill-guess-the-number-example) | guess the number – higher or lower, five guesses |
+| [ovos-skill-did-you-mean-example](https://github.com/emkay-voice/ovos-skill-did-you-mean-example) | a fallback that suggests what you could say |
+| [ovos-skill-music-example](https://github.com/emkay-voice/ovos-skill-music-example) | notes, drums and sounds on Emkay's synth, and the jam band |
+| [ovos-skill-faces-example](https://github.com/emkay-voice/ovos-skill-faces-example) | a robot face, and pictures on the screen |
+| [ovos-skill-own-radio-example](https://github.com/emkay-voice/ovos-skill-own-radio-example) | your own radio, with stations from SomaFM |
+| [ovos-skill-bedtime-stories-example](https://github.com/emkay-voice/ovos-skill-bedtime-stories-example) | bedtime stories, read a sentence at a time – pause and continue |
+| [ovos-skill-house-example](https://github.com/emkay-voice/ovos-skill-house-example) | the house: lights through Home Assistant, the weather outside, the doorbell |
+
+Written in Python, each in all of Emkay's languages – start from one in *Emkay: New skill*, or use it as a GitHub template:
 
 | Repository | What it shows |
 |---|---|
@@ -102,6 +128,8 @@ Templates, each in all of Emkay's languages – start from one in *Emkay: New sk
 | [ovos-phal-plugin-ha-link](https://github.com/emkay-voice/ovos-phal-plugin-ha-link) | links an OpenVoiceOS device to Home Assistant from the device's side – its bus and control panel, no open ports, works behind NAT |
 | [ovos-phal-plugin-midi](https://github.com/emkay-voice/ovos-phal-plugin-midi) | a MIDI instrument on the bus: a General MIDI synth skills play note by note, MIDI keyboards in, real instruments out |
 | [ovos-ocp-tts-plugin](https://github.com/emkay-voice/ovos-ocp-tts-plugin) | text read aloud as media: `tts//` uris play as sentences in the device's own voice ([ovos-media#240](https://github.com/OpenVoiceOS/ovos-media/issues/240)) |
+| [ovos-audio-transformer-plugin-autovolume](https://github.com/emkay-voice/ovos-audio-transformer-plugin-autovolume) | speaks up when the room is noisy and softly when it's quiet, and learns the volume you like – only loudness is measured |
+| [ovos-audio-transformer-plugin-overheard-manners](https://github.com/emkay-voice/ovos-audio-transformer-plugin-overheard-manners) | gently comments on swearing it overhears – spotted on the device, nothing recorded or sent |
 | [ovos-network-log](https://github.com/emkay-voice/ovos-network-log) | a network log for any OpenVoiceOS: every request – when, where, who asked, never what |
 | [ovos-PHAL-plugin-netpolicy](https://github.com/emkay-voice/ovos-PHAL-plugin-netpolicy) | per-service network policy, including enforced Tor routing (design stage) |
 
@@ -113,6 +141,7 @@ Templates, each in all of Emkay's languages – start from one in *Emkay: New sk
 | [ovos-skill-guardian](https://github.com/emkay-voice/ovos-skill-guardian) | your privacy by voice: what went out today, who hears you, going offline |
 | [ovos-skill-store](https://github.com/emkay-voice/ovos-skill-store) | find and install skills by voice, from one or more skill stores |
 | [ovos-skill-kiosk](https://github.com/emkay-voice/ovos-skill-kiosk) | full screen, screen kept on and install as an app, by voice |
+| [ovos-skill-autovolume](https://github.com/emkay-voice/ovos-skill-autovolume) | auto volume by voice: on and off, how it stands, forget what it has learned |
 | [ovos-skill-wikidata](https://github.com/emkay-voice/ovos-skill-wikidata) | short, current facts from Wikidata – who leads a country, capitals, population, birthdays, where places are; no keys |
 | [ovos-skill-wiki-offline](https://github.com/emkay-voice/ovos-skill-wiki-offline) | fully offline general knowledge: Wikipedia's ~10,000 vital articles |
 | [ovos-skill-karaoke](https://github.com/emkay-voice/ovos-skill-karaoke) | the device sings – its own voice autotuned onto the melody, with a band – or plays karaoke, with words and chords on the screen |
@@ -131,6 +160,7 @@ Providers for the [common reading pipeline](https://github.com/OpenVoiceOS/ovos-
 | [ovos-skill-andersen-tales](https://github.com/emkay-voice/ovos-skill-andersen-tales) | Hans Christian Andersen's fairy tales |
 | [ovos-skill-grimm-tales](https://github.com/emkay-voice/ovos-skill-grimm-tales) | the Brothers Grimm's fairy tales |
 | [ovos-skill-andrew-lang-tales](https://github.com/emkay-voice/ovos-skill-andrew-lang-tales) | Andrew Lang's Fairy Books |
+| [ovos-skill-1001-nights](https://github.com/emkay-voice/ovos-skill-1001-nights) | tales from the Thousand and One Nights – Ali Baba, Aladdin, Sindbad – from Wikisource |
 | [ovos-skill-bechstein-tales](https://github.com/emkay-voice/ovos-skill-bechstein-tales) | Ludwig Bechstein's German fairy tales (German) |
 | [ovos-skill-cosquin-tales](https://github.com/emkay-voice/ovos-skill-cosquin-tales) | Emmanuel Cosquin's Lorraine folk tales (French) |
 | [ovos-skill-365tomorrows-stories](https://github.com/emkay-voice/ovos-skill-365tomorrows-stories) | daily flash sci-fi from 365tomorrows.com |
@@ -153,6 +183,7 @@ Converted models are published on Hugging Face: [Emkay-Voice](https://huggingfac
 
 | Repository | What it is |
 |---|---|
+| [emkay-kiosk](https://github.com/emkay-voice/emkay-kiosk) | guides and scripts to give Emkay a fixed screen of its own – iPhone/iPad, Android, Windows, Linux and Raspberry Pi in kiosk mode |
 | [emkay-capsule](https://github.com/emkay-voice/emkay-capsule) | a 3D-printable shell that stands a phone upright as an Emkay speaker, inspired by the 2018 Mark II Kickstarter concept (concept stage) |
 
 ## Thanks
