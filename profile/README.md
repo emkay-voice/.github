@@ -56,6 +56,15 @@ settings. With Emkay Home, the house and every Emkay in it. On the Home Assistan
 [OpenVoiceOS integration](https://github.com/andlo/ha-ovos-integration), which works for any
 OpenVoiceOS.
 
+### The home
+
+Every brand in the house in one home, by voice: IKEA DIRIGERA, Philips Hue, Shelly and Home Assistant
+side by side – lights, heat, blinds and what's happening – and everything stays in the house. "Turn off
+the light" means the room the Emkay stands in; with two ceiling lamps it asks which one; water and smoke
+are always said, on every Emkay. Rooms, names and pairing on the control panel's page *Home*. It runs in
+Emkay Home, and works on any OpenVoiceOS. It is not a new Home Assistant: no dashboards or automations in
+it – automations you make yourself, as a skill, in Emkay Blocks.
+
 ## Repositories
 
 ### The app
@@ -66,6 +75,18 @@ OpenVoiceOS.
 | [emkay-home](https://github.com/emkay-voice/emkay-home) | Emkay Home, the OpenVoiceOS for the house – every Emkay can be its satellite; one line installs it, a QR code adds a device ([emkay.ai/home](https://emkay.ai/home/)) |
 | [store](https://github.com/emkay-voice/store) | the Emkay skill store, [store.emkay.ai](https://store.emkay.ai/) – complete, working skills only, tested every night, installed straight into your Emkay |
 | [emkay-voice.github.io](https://github.com/emkay-voice/emkay-voice.github.io) | the project page, [emkay.ai](https://emkay.ai/) |
+
+### The home – every brand in one home
+
+| Repository | What it is |
+|---|---|
+| [ovos-PHAL-plugin-home](https://github.com/emkay-voice/ovos-PHAL-plugin-home) | the home: one contract on the bus for rooms, devices, scenes and events, whatever brands it is made of ([SPEC.md](https://github.com/emkay-voice/ovos-PHAL-plugin-home/blob/main/SPEC.md)), with the control panel's page *Home* |
+| [ovos-skill-home](https://github.com/emkay-voice/ovos-skill-home) | the home by voice: lights, heat, blinds, scenes, "is the door open", and what happens in the house |
+| [ovos-home-plugin-homeassistant](https://github.com/emkay-voice/ovos-home-plugin-homeassistant) | Home Assistant as a brand: what it exposes to voice assistants, its areas and aliases – with the login the device already has |
+| [ovos-home-plugin-dirigera](https://github.com/emkay-voice/ovos-home-plugin-dirigera) | IKEA DIRIGERA: lights, outlets, blinds, air purifiers, sensors, remotes, rooms and scenes – paired with the hub's button |
+| [ovos-home-plugin-hue](https://github.com/emkay-voice/ovos-home-plugin-hue) | Philips Hue: lights with colour, rooms, scenes, sensors and switches, over the bridge's own local API |
+| [ovos-home-plugin-shelly](https://github.com/emkay-voice/ovos-home-plugin-shelly) | Shelly: relays, plugs, dimmers, covers and sensors behind the switches you already have – found on the network |
+| [ovos-home-plugin-demo](https://github.com/emkay-voice/ovos-home-plugin-demo) | a demo house that isn't there – for trying it, tests, Emkay Dev and skill makers |
 
 ### Emkay Dev – make a skill
 
