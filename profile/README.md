@@ -73,6 +73,8 @@ it – automations you make yourself, as a skill, in Emkay Blocks.
 |---|---|
 | [emkay](https://github.com/emkay-voice/emkay) | the app: OpenVoiceOS in the browser, served at [app.emkay.ai](https://app.emkay.ai/) |
 | [emkay-home](https://github.com/emkay-voice/emkay-home) | Emkay Home, the OpenVoiceOS for the house – every Emkay can be its satellite; one line installs it, a QR code adds a device ([emkay.ai/home](https://emkay.ai/home/)) |
+| [emkay-home-bootable](https://github.com/emkay-voice/emkay-home-bootable) | Emkay Home ready to write to an SD card, a USB stick or a disk: a Raspberry Pi image and a PC/VM image that become the house on first boot |
+| [emkay-home-portable](https://github.com/emkay-voice/emkay-home-portable) | Emkay Home on the computer you already have: Start and Stop launchers for Windows (WSL 2), macOS (Lima) and Linux |
 | [store](https://github.com/emkay-voice/store) | the Emkay skill store, [store.emkay.ai](https://store.emkay.ai/) – complete, working skills only, tested every night, installed straight into your Emkay |
 | [emkay-voice.github.io](https://github.com/emkay-voice/emkay-voice.github.io) | the project page, [emkay.ai](https://emkay.ai/) |
 
