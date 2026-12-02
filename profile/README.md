@@ -77,6 +77,7 @@ it – automations you make yourself, as a skill, in Emkay Blocks.
 | [emkay-home-portable](https://github.com/emkay-voice/emkay-home-portable) | Emkay Home on the computer you already have: Start and Stop launchers for Windows (WSL 2), macOS (Lima) and Linux |
 | [store](https://github.com/emkay-voice/store) | the Emkay skill store, [store.emkay.ai](https://store.emkay.ai/) – complete, working skills only, tested every night, installed straight into your Emkay |
 | [emkay-voice.github.io](https://github.com/emkay-voice/emkay-voice.github.io) | the project page, [emkay.ai](https://emkay.ai/) |
+| [media](https://github.com/emkay-voice/media) | Emkay's videos and recordings – the promo film, demos and Emkay's songs – and how they are made ([emkay.ai/media](https://emkay.ai/media/)) |
 
 ### The home – every brand in one home
 
@@ -123,6 +124,7 @@ Made in Emkay Blocks – each example opens in Blocks, and is a template in Emka
 | [ovos-skill-own-radio-example](https://github.com/emkay-voice/ovos-skill-own-radio-example) | your own radio, with stations from SomaFM |
 | [ovos-skill-bedtime-stories-example](https://github.com/emkay-voice/ovos-skill-bedtime-stories-example) | bedtime stories, read a sentence at a time – pause and continue |
 | [ovos-skill-house-example](https://github.com/emkay-voice/ovos-skill-house-example) | the house: lights through Home Assistant, the weather outside, the doorbell |
+| [ovos-skill-water-break-example](https://github.com/emkay-voice/ovos-skill-water-break-example) | a water break every 45 minutes on weekdays – with a notification when Emkay is behind other windows |
 
 Written in Python, each in all of Emkay's languages – start from one in *Emkay: New skill*, or use it as a GitHub template:
 
@@ -146,6 +148,7 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-audio-plugin-browser](https://github.com/emkay-voice/ovos-audio-plugin-browser) | audio backend: music, radio and podcasts in the browser's `<audio>` element |
 | [ovos-stt-plugin-whisper-browser](https://github.com/emkay-voice/ovos-stt-plugin-whisper-browser) | Whisper speech recognition on the device, in the browser – audio never leaves it |
 | [ovos-stt-plugin-browser](https://github.com/emkay-voice/ovos-stt-plugin-browser) | the browser's own speech recognition (Web Speech API) |
+| [ovos-tts-plugin-browser](https://github.com/emkay-voice/ovos-tts-plugin-browser) | the browser's own voices (Web Speech API, speechSynthesis) – for devices too small for Piper |
 | [ovos-tts-plugin-piper-browser](https://github.com/emkay-voice/ovos-tts-plugin-piper-browser) | Piper voices made on the device, in the browser |
 | [ovos-assist-pipeline-plugin](https://github.com/emkay-voice/ovos-assist-pipeline-plugin) | intent pipeline: what Home Assistant's Assist recognizes (lights, heating, rooms) goes to Home Assistant |
 | [ovos-phal-plugin-ha-link](https://github.com/emkay-voice/ovos-phal-plugin-ha-link) | links an OpenVoiceOS device to Home Assistant from the device's side – its bus and control panel, no open ports, works behind NAT |
@@ -167,12 +170,30 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-skill-autovolume](https://github.com/emkay-voice/ovos-skill-autovolume) | auto volume by voice: on and off, how it stands, forget what it has learned |
 | [ovos-skill-wikidata](https://github.com/emkay-voice/ovos-skill-wikidata) | short, current facts from Wikidata – who leads a country, capitals, population, birthdays, where places are; no keys |
 | [ovos-skill-wiki-offline](https://github.com/emkay-voice/ovos-skill-wiki-offline) | fully offline general knowledge: Wikipedia's ~10,000 vital articles |
+| [ovos-skill-geography](https://github.com/emkay-voice/ovos-skill-geography) | capitals, continents, borders, area, currency and languages of the 194 UN member states – fully offline, with the country on a map |
+| [ovos-skill-geometry](https://github.com/emkay-voice/ovos-skill-geometry) | shapes and terms, formulas and Pythagoras, recited and worked out – with the figure on the screen |
+| [ovos-skill-calculator](https://github.com/emkay-voice/ovos-skill-calculator) | a calculator: arithmetic, percentages, squares and roots – fully offline |
+| [ovos-skill-convert](https://github.com/emkay-voice/ovos-skill-convert) | a unit converter: length, weight, volume, temperature, speed and more – fully offline |
 | [ovos-skill-karaoke](https://github.com/emkay-voice/ovos-skill-karaoke) | the device sings – its own voice autotuned onto the melody, with a band – or plays karaoke, with words and chords on the screen |
 | [ovos-skill-jamband](https://github.com/emkay-voice/ovos-skill-jamband) | a band you lead with your voice: drums, then bass, then the whole band, in any style and key |
 | [ovos-skill-music-teacher](https://github.com/emkay-voice/ovos-skill-music-teacher) | piano, guitar and bass lessons: it shows you, plays it, listens to you play and tells you what was right; a tuner, and a course per instrument |
 | [ovos-skill-intercom](https://github.com/emkay-voice/ovos-skill-intercom) | spoken messages to another OVOS device in the house, with a spoken reply |
 | [ovos-skill-nato-alphabet](https://github.com/emkay-voice/ovos-skill-nato-alphabet) | spells words with the NATO alphabet – Alpha, Bravo, Charlie… |
 | [ovos-skill-morse-code](https://github.com/emkay-voice/ovos-skill-morse-code) | text to and from Morse code, played as beeps |
+
+### Learn and practice
+
+Emkay as a teacher: it talks you through it, shows it on the screen and – where it fits – plays along.
+
+| Repository | What it is |
+|---|---|
+| [ovos-skill-exercise-coach](https://github.com/emkay-voice/ovos-skill-exercise-coach) | guided exercises at home with moving pictures – chair exercises, an exercise band, balance and calm breathing, with the jam band playing along |
+| [ovos-skill-dance-teacher](https://github.com/emkay-voice/ovos-skill-dance-teacher) | learn to dance at home: footprints that light up on the beat, a dancing figure, dance counts – waltz, cha-cha, swing, line dance, lanciers |
+| [ovos-skill-math-practice](https://github.com/emkay-voice/ovos-skill-math-practice) | counting, times tables and arithmetic quizzes, written on a board with dots to count |
+| [ovos-skill-geography-practice](https://github.com/emkay-voice/ovos-skill-geography-practice) | capitals, continents and borders – quizzes and lessons with maps and flags, and a map and a flag quiz |
+| [ovos-skill-geometry-practice](https://github.com/emkay-voice/ovos-skill-geometry-practice) | shapes, area, perimeter and Pythagoras – quizzes and lessons with the figures on the screen |
+| [ovos-skill-science-practice](https://github.com/emkay-voice/ovos-skill-science-practice) | science facts and quizzes – the periodic table, the solar system (idea stage) |
+| [ovos-skill-trivia-quiz](https://github.com/emkay-voice/ovos-skill-trivia-quiz) | a trivia quiz game (idea stage) |
 
 ### Stories and reading
 
