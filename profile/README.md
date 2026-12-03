@@ -5,7 +5,7 @@
 <p align="center"><b>A stock <a href="https://openvoiceos.org">OpenVoiceOS</a> voice assistant, running in your browser.</b><br>
 Phone, tablet, TV or a Raspberry Pi in kiosk mode – nothing to install.</p>
 
-<p align="center"><a href="https://app.emkay.ai/"><b>Open Emkay</b></a> · <a href="https://emkay.ai/">emkay.ai</a> · <a href="https://emkay.ai/home/">Emkay Home</a> · <a href="https://store.emkay.ai/">Skill store</a> · <a href="https://dev.emkay.ai/">Emkay Dev</a> · <a href="https://blocks.emkay.ai/">Emkay Blocks</a> · <a href="https://github.com/emkay-voice/emkay">Source</a> · <a href="https://huggingface.co/Emkay-Voice">Models</a></p>
+<p align="center"><a href="https://app.emkay.ai/"><b>Open Emkay</b></a> · <a href="https://emkay.ai/">emkay.ai</a> · <a href="https://emkay.ai/home/">Emkay Home</a> · <a href="https://store.emkay.ai/">Skill store</a> · <a href="https://my.emkay.ai/">My Emkay</a> · <a href="https://dev.emkay.ai/">Emkay Dev</a> · <a href="https://blocks.emkay.ai/">Emkay Blocks</a> · <a href="https://github.com/emkay-voice/emkay">Source</a> · <a href="https://huggingface.co/Emkay-Voice">Models</a></p>
 
 ---
 
@@ -65,6 +65,18 @@ are always said, on every Emkay. Rooms, names and pairing on the control panel's
 Emkay Home, and works on any OpenVoiceOS. It is not a new Home Assistant: no dashboards or automations in
 it – automations you make yourself, as a skill, in Emkay Blocks.
 
+### My Emkay
+
+The Emkay on the work PC, the one in the living room and the old tablet in the bedroom are one
+Emkay: three workouts in the bedroom this morning, so the one at work is number four; change the
+coach's music at work, and the bedroom has it too. They are synced, not connected – each works on
+its own and catches up when it can – and they meet in a place you choose (a private GitHub
+repository, or your own Nextcloud), every device writing only its own file, sealed with a key only
+your devices have. No Emkay Home or Home Assistant needed, and no server of ours. Skills are never
+copied between them – an old tablet can't take what a PC can – they are in your library, and you
+choose which device gets which, from [my.emkay.ai](https://my.emkay.ai/): your devices, their
+skills and settings, in any browser, with no account.
+
 ## Repositories
 
 ### The app
@@ -75,6 +87,7 @@ it – automations you make yourself, as a skill, in Emkay Blocks.
 | [emkay-home](https://github.com/emkay-voice/emkay-home) | Emkay Home, the OpenVoiceOS for the house – every Emkay can be its satellite; one line installs it, a QR code adds a device ([emkay.ai/home](https://emkay.ai/home/)) |
 | [emkay-home-bootable](https://github.com/emkay-voice/emkay-home-bootable) | Emkay Home ready to write to an SD card, a USB stick or a disk: a Raspberry Pi image and a PC/VM image that become the house on first boot |
 | [emkay-home-portable](https://github.com/emkay-voice/emkay-home-portable) | Emkay Home on the computer you already have: Start and Stop launchers for Windows (WSL 2), macOS (Lima) and Linux |
+| [my](https://github.com/emkay-voice/my) | My Emkay, [my.emkay.ai](https://my.emkay.ai/) – your Emkays as one: the devices, the skills on each, your library of skills and their settings, in any browser; log in by scanning a device's QR code |
 | [store](https://github.com/emkay-voice/store) | the Emkay skill store, [store.emkay.ai](https://store.emkay.ai/) – complete, working skills only, tested every night, installed straight into your Emkay |
 | [emkay-voice.github.io](https://github.com/emkay-voice/emkay-voice.github.io) | the project page, [emkay.ai](https://emkay.ai/) |
 | [media](https://github.com/emkay-voice/media) | Emkay's videos and recordings – the promo film, demos and Emkay's songs – and how they are made ([emkay.ai/media](https://emkay.ai/media/)) |
@@ -156,6 +169,7 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-ocp-tts-plugin](https://github.com/emkay-voice/ovos-ocp-tts-plugin) | text read aloud as media: `tts//` uris play as sentences in the device's own voice ([ovos-media#240](https://github.com/OpenVoiceOS/ovos-media/issues/240)) |
 | [ovos-audio-transformer-plugin-autovolume](https://github.com/emkay-voice/ovos-audio-transformer-plugin-autovolume) | speaks up when the room is noisy and softly when it's quiet, and learns the volume you like – only loudness is measured |
 | [ovos-audio-transformer-plugin-overheard-manners](https://github.com/emkay-voice/ovos-audio-transformer-plugin-overheard-manners) | gently comments on swearing it overhears – spotted on the device, nothing recorded or sent |
+| [ovos-PHAL-plugin-sync](https://github.com/emkay-voice/ovos-PHAL-plugin-sync) | several devices that are one assistant: the skills' settings, language and place, and what skills remember, shared through a storage you choose and sealed with a key only your devices have – the page *My devices* in the control panel |
 | [ovos-network-log](https://github.com/emkay-voice/ovos-network-log) | a network log for any OpenVoiceOS: every request – when, where, who asked, never what |
 | [ovos-PHAL-plugin-netpolicy](https://github.com/emkay-voice/ovos-PHAL-plugin-netpolicy) | per-service network policy, including enforced Tor routing (design stage) |
 
@@ -177,6 +191,7 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-skill-karaoke](https://github.com/emkay-voice/ovos-skill-karaoke) | the device sings – its own voice autotuned onto the melody, with a band – or plays karaoke, with words and chords on the screen |
 | [ovos-skill-jamband](https://github.com/emkay-voice/ovos-skill-jamband) | a band you lead with your voice: drums, then bass, then the whole band, in any style and key |
 | [ovos-skill-music-teacher](https://github.com/emkay-voice/ovos-skill-music-teacher) | piano, guitar and bass lessons: it shows you, plays it, listens to you play and tells you what was right; a tuner, and a course per instrument |
+| [ovos-skill-my-devices](https://github.com/emkay-voice/ovos-skill-my-devices) | your other devices by voice: "sync with my other devices", "when did you last sync?", "which devices are you together with?" |
 | [ovos-skill-intercom](https://github.com/emkay-voice/ovos-skill-intercom) | spoken messages to another OVOS device in the house, with a spoken reply |
 | [ovos-skill-nato-alphabet](https://github.com/emkay-voice/ovos-skill-nato-alphabet) | spells words with the NATO alphabet – Alpha, Bravo, Charlie… |
 | [ovos-skill-morse-code](https://github.com/emkay-voice/ovos-skill-morse-code) | text to and from Morse code, played as beeps |
