@@ -5,7 +5,7 @@
 <p align="center"><b>A stock <a href="https://openvoiceos.org">OpenVoiceOS</a> voice assistant, running in your browser.</b><br>
 Phone, tablet, TV or a Raspberry Pi in kiosk mode – nothing to install.</p>
 
-<p align="center"><a href="https://app.emkay.ai/"><b>Open Emkay</b></a> · <a href="https://emkay.ai/">emkay.ai</a> · <a href="https://emkay.ai/home/">Emkay Home</a> · <a href="https://store.emkay.ai/">Skill store</a> · <a href="https://my.emkay.ai/">My Emkay</a> · <a href="https://dev.emkay.ai/">Emkay Dev</a> · <a href="https://blocks.emkay.ai/">Emkay Blocks</a> · <a href="https://github.com/emkay-voice/emkay">Source</a> · <a href="https://huggingface.co/Emkay-Voice">Models</a></p>
+<p align="center"><a href="https://app.emkay.ai/"><b>Open Emkay</b></a> · <a href="https://emkay.ai/">emkay.ai</a> · <a href="https://emkay.ai/manual/">Manual</a> · <a href="https://emkay.ai/home/">Emkay Home</a> · <a href="https://store.emkay.ai/">Skill store</a> · <a href="https://my.emkay.ai/">My Emkay</a> · <a href="https://dev.emkay.ai/">Emkay Dev</a> · <a href="https://blocks.emkay.ai/">Emkay Blocks</a> · <a href="https://github.com/emkay-voice/emkay">Source</a> · <a href="https://huggingface.co/Emkay-Voice">Models</a></p>
 
 ---
 
@@ -77,6 +77,21 @@ copied between them – an old tablet can't take what a PC can – they are in y
 choose which device gets which, from [my.emkay.ai](https://my.emkay.ai/): your devices, their
 skills and settings, in any browser, with no account.
 
+### Calendar, lists and schedules
+
+The family's calendar, the shopping list and the school week, by voice: "what are we doing
+today?", "put milk on the shopping list", "what does Emil have tomorrow?". Yours follow you to all
+your devices through My Emkay; the household's live in Emkay Home, alongside yours. Calendars come
+from where they already are – sources are plugins, starting with calendar addresses (ICS) such as
+the school's, the sports club's or the bin collection.
+
+### Sharing in the house
+
+Each Emkay thinks for itself, but can borrow from another device in the house what a browser
+can't do – the home's lights, a MIDI keyboard, or the house's larger assistant once you turn it on –
+over the local network only, with no server. A middle way between an Emkay on its own and a
+HiveMind satellite.
+
 ## Repositories
 
 ### The app
@@ -92,6 +107,13 @@ skills and settings, in any browser, with no account.
 | [emkay-voice.github.io](https://github.com/emkay-voice/emkay-voice.github.io) | the project page, [emkay.ai](https://emkay.ai/) |
 | [media](https://github.com/emkay-voice/media) | Emkay's videos and recordings – the promo film, demos and Emkay's songs – and how they are made ([emkay.ai/media](https://emkay.ai/media/)) |
 
+### The manual and the design
+
+| Repository | What it is |
+|---|---|
+| [manual](https://github.com/emkay-voice/manual) | the Emkay family – a manual: the idea, how the parts fit together, and every skill and plugin ([emkay.ai/manual](https://emkay.ai/manual/)) |
+| [design](https://github.com/emkay-voice/design) | how emkay-voice does things: the design guide for its skills and plugins – icons, README, skill.json, pyproject, repos – with the icon tool and a daily audit |
+
 ### The home – every brand in one home
 
 | Repository | What it is |
@@ -103,6 +125,17 @@ skills and settings, in any browser, with no account.
 | [ovos-home-plugin-hue](https://github.com/emkay-voice/ovos-home-plugin-hue) | Philips Hue: lights with colour, rooms, scenes, sensors and switches, over the bridge's own local API |
 | [ovos-home-plugin-shelly](https://github.com/emkay-voice/ovos-home-plugin-shelly) | Shelly: relays, plugs, dimmers, covers and sensors behind the switches you already have – found on the network |
 | [ovos-home-plugin-demo](https://github.com/emkay-voice/ovos-home-plugin-demo) | a demo house that isn't there – for trying it, tests, Emkay Dev and skill makers |
+
+### Calendar, lists and schedules
+
+| Repository | What it is |
+|---|---|
+| [ovos-PHAL-plugin-calendar](https://github.com/emkay-voice/ovos-PHAL-plugin-calendar) | the household's calendars, lists and schedules: one contract on the bus, a manager, and sources as plugins – a house lends it to its devices with peers |
+| [ovos-calendar-plugin-ics](https://github.com/emkay-voice/ovos-calendar-plugin-ics) | calendar addresses (ICS, webcal) – the school's, the sports club's, the bin collection, the holidays |
+| [ovos-calendar-plugin-sync](https://github.com/emkay-voice/ovos-calendar-plugin-sync) | your own calendars, schedules and lists on every device of yours, through My Emkay – no server |
+| [ovos-skill-calendar](https://github.com/emkay-voice/ovos-skill-calendar) | the calendar by voice – what are we doing today, put an appointment in, when is it, cancel it |
+| [ovos-skill-lists](https://github.com/emkay-voice/ovos-skill-lists) | the shopping list and any other list by voice – yours on all your devices, or the family's shared one |
+| [ovos-skill-schedule](https://github.com/emkay-voice/ovos-skill-schedule) | schedules by voice – the school week, work shifts, training: what does Emil have tomorrow, when is he done |
 
 ### Emkay Dev – make a skill
 
@@ -170,8 +203,11 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-audio-transformer-plugin-autovolume](https://github.com/emkay-voice/ovos-audio-transformer-plugin-autovolume) | speaks up when the room is noisy and softly when it's quiet, and learns the volume you like – only loudness is measured |
 | [ovos-audio-transformer-plugin-overheard-manners](https://github.com/emkay-voice/ovos-audio-transformer-plugin-overheard-manners) | gently comments on swearing it overhears – spotted on the device, nothing recorded or sent |
 | [ovos-PHAL-plugin-sync](https://github.com/emkay-voice/ovos-PHAL-plugin-sync) | several devices that are one assistant: the skills' settings, language and place, and what skills remember, shared through a storage you choose and sealed with a key only your devices have – the page *My devices* in the control panel |
+| [ovos-PHAL-plugin-peers](https://github.com/emkay-voice/ovos-PHAL-plugin-peers) | devices that each think for themselves but borrow from each other what they can't do – the home's lights, a MIDI keyboard – on the LAN only, no server (alpha) |
+| [ovos-peer-persona-plugin](https://github.com/emkay-voice/ovos-peer-persona-plugin) | a persona another device lends through peers – the house's larger assistant – as one of your own |
+| [ovos-media-provider-ha-music](https://github.com/emkay-voice/ovos-media-provider-ha-music) | Music Assistant through Home Assistant: "play Kim Larsen in the living room" – nothing to set up, it uses the link to Home Assistant the device already has |
 | [ovos-network-log](https://github.com/emkay-voice/ovos-network-log) | a network log for any OpenVoiceOS: every request – when, where, who asked, never what |
-| [ovos-PHAL-plugin-netpolicy](https://github.com/emkay-voice/ovos-PHAL-plugin-netpolicy) | per-service network policy, including enforced Tor routing (design stage) |
+| [ovos-PHAL-plugin-netpolicy](https://github.com/emkay-voice/ovos-PHAL-plugin-netpolicy) | per-service network policy – direct or blocked per service, and local only (first alpha) |
 
 ### OVOS skills
 
