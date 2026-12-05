@@ -230,6 +230,7 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-skill-music-teacher](https://github.com/emkay-voice/ovos-skill-music-teacher) | piano, guitar and bass lessons: it shows you, plays it, listens to you play and tells you what was right; a tuner, and a course per instrument |
 | [ovos-skill-my-devices](https://github.com/emkay-voice/ovos-skill-my-devices) | your other devices by voice: "sync with my other devices", "when did you last sync?", "which devices are you together with?" |
 | [ovos-skill-intercom](https://github.com/emkay-voice/ovos-skill-intercom) | spoken messages to another OVOS device in the house, with a spoken reply |
+| [ovos-skill-hygge](https://github.com/emkay-voice/ovos-skill-hygge) | something cosy on the screen when nothing else is going on – xfishtank's fish, a candle, the advent wreath, snow, northern lights – stepping aside the moment you speak |
 | [ovos-skill-nato-alphabet](https://github.com/emkay-voice/ovos-skill-nato-alphabet) | spells words with the NATO alphabet – Alpha, Bravo, Charlie… |
 | [ovos-skill-morse-code](https://github.com/emkay-voice/ovos-skill-morse-code) | text to and from Morse code, played as beeps |
 
