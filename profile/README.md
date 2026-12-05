@@ -53,7 +53,7 @@ jam band by voice, all made on the device.
 own page, no token. Lights and heating by voice through Assist, and Emkay shows up in Home
 Assistant as a device of its own – volume, listening on and off, "say", its control panel's
 settings. With Emkay Home, the house and every Emkay in it. On the Home Assistant side it is the
-[OpenVoiceOS integration](https://github.com/andlo/ha-ovos-integration), which works for any
+[OpenVoiceOS integration](https://github.com/emkay-voice/ha-ovos-integration), which works for any
 OpenVoiceOS.
 
 ### The home
@@ -198,6 +198,7 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-tts-plugin-piper-browser](https://github.com/emkay-voice/ovos-tts-plugin-piper-browser) | Piper voices made on the device, in the browser |
 | [ovos-assist-pipeline-plugin](https://github.com/emkay-voice/ovos-assist-pipeline-plugin) | intent pipeline: what Home Assistant's Assist recognizes (lights, heating, rooms) goes to Home Assistant |
 | [ovos-phal-plugin-ha-link](https://github.com/emkay-voice/ovos-phal-plugin-ha-link) | links an OpenVoiceOS device to Home Assistant from the device's side – its bus and control panel, no open ports, works behind NAT |
+| [ha-ovos-integration](https://github.com/emkay-voice/ha-ovos-integration) | the Home Assistant side: one integration for any OpenVoiceOS – each device with its control-panel settings, network log and Assist satellite; installed with HACS |
 | [ovos-phal-plugin-midi](https://github.com/emkay-voice/ovos-phal-plugin-midi) | a MIDI instrument on the bus: a General MIDI synth skills play note by note, MIDI keyboards in, real instruments out |
 | [ovos-ocp-tts-plugin](https://github.com/emkay-voice/ovos-ocp-tts-plugin) | text read aloud as media: `tts//` uris play as sentences in the device's own voice ([ovos-media#240](https://github.com/OpenVoiceOS/ovos-media/issues/240)) |
 | [ovos-audio-transformer-plugin-autovolume](https://github.com/emkay-voice/ovos-audio-transformer-plugin-autovolume) | speaks up when the room is noisy and softly when it's quiet, and learns the volume you like – only loudness is measured |
