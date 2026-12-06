@@ -45,7 +45,9 @@ places – ⚙ → *Where should Emkay think?*: on the device, in the house with
 (HiveMind), or with **Home Assistant** (an Assist satellite). Short, current facts come from
 Wikidata, the horoscope and the OpenVoiceOS blog are read aloud, and Emkay has started making
 music: it sings – autotuned onto the melody, with a band behind it – plays karaoke, and leads a
-jam band by voice, all made on the device.
+jam band by voice, all made on the device. And it plays games: voice adventures – like
+*Emkay in Space* and the big *Emkay's Quest* – and two games of another kind, *Pixman* and *Star
+Patrol*, with pictures on the screen and the jam band playing along.
 
 ### Home Assistant
 
@@ -247,6 +249,24 @@ Emkay as a teacher: it talks you through it, shows it on the screen and – wher
 | [ovos-skill-geometry-practice](https://github.com/emkay-voice/ovos-skill-geometry-practice) | shapes, area, perimeter and Pythagoras – quizzes and lessons with the figures on the screen |
 | [ovos-skill-science-practice](https://github.com/emkay-voice/ovos-skill-science-practice) | science facts and quizzes – the periodic table, the solar system (idea stage) |
 | [ovos-skill-trivia-quiz](https://github.com/emkay-voice/ovos-skill-trivia-quiz) | a trivia quiz game (idea stage) |
+
+### Games and adventures
+
+Games you play by voice, with pictures on the screen and the jam band playing along – on a phone
+standing up as well as on a screen lying down. While a game is on, what you say goes to the game
+first, and *stop* saves it.
+
+| Repository | What it is |
+|---|---|
+| [ovos-skill-adventure](https://github.com/emkay-voice/ovos-skill-adventure) | the adventure engine: explore, pick things up and solve puzzles by voice; the adventures are plugins, or made in Emkay Blocks |
+| [ovos-adventure-plugin-emkay-in-space](https://github.com/emkay-voice/ovos-adventure-plugin-emkay-in-space) | *Emkay in Space* – an adventure on a spaceship |
+| [ovos-adventure-plugin-emkays-quest](https://github.com/emkay-voice/ovos-adventure-plugin-emkays-quest) | *Emkay's Quest* – the big one: a fairytale land where the stories are getting mixed up |
+| [ovos-adventure-plugin-sunken-ship](https://github.com/emkay-voice/ovos-adventure-plugin-sunken-ship) | *The Sunken Ship* – Åke Forslund's Underwater Adventure from the Mycroft days, reworked |
+| [ovos-adventure-plugin-night-watch](https://github.com/emkay-voice/ovos-adventure-plugin-night-watch) | *The Night Watch* – a museum where the exhibits wake up at midnight |
+| [ovos-adventure-plugin-dragons-egg](https://github.com/emkay-voice/ovos-adventure-plugin-dragons-egg), [-egg-hunt](https://github.com/emkay-voice/ovos-adventure-plugin-egg-hunt), [-hatchery](https://github.com/emkay-voice/ovos-adventure-plugin-hatchery) | three adventures with the OVOS egg |
+| [ovos-adventure-plugin-cloak-of-darkness](https://github.com/emkay-voice/ovos-adventure-plugin-cloak-of-darkness), [-colossal-cave](https://github.com/emkay-voice/ovos-adventure-plugin-colossal-cave) | two classics: *Cloak of Darkness* and *Colossal Cave* |
+| [ovos-skill-pixman](https://github.com/emkay-voice/ovos-skill-pixman) | a maze game, turn by turn: you say *left*, Pixman walks and eats the golden dots, then the ghosts take their steps |
+| [ovos-skill-star-patrol](https://github.com/emkay-voice/ovos-skill-star-patrol) | the 1971 space game by voice: command the starship Emkay against the Krakons – *shields 500*, *torpedo course 3* |
 
 ### Stories and reading
 
