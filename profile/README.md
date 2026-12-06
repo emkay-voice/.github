@@ -259,7 +259,7 @@ first, and *stop* saves it.
 | Repository | What it is |
 |---|---|
 | [ovos-skill-adventure](https://github.com/emkay-voice/ovos-skill-adventure) | the adventure engine: explore, pick things up and solve puzzles by voice; the adventures are plugins, or made in Emkay Blocks |
-| [ovos-adventure-plugin-emkay-in-space](https://github.com/emkay-voice/ovos-adventure-plugin-emkay-in-space) | *Emkay in Space* – an adventure on a spaceship |
+| [ovos-adventure-plugin-emkay-in-space](https://github.com/emkay-voice/ovos-adventure-plugin-emkay-in-space) | *Emkay in Space* – you wake up alone on a spaceship whose computer does not want you to leave: find Emkay, find a way out |
 | [ovos-adventure-plugin-emkays-quest](https://github.com/emkay-voice/ovos-adventure-plugin-emkays-quest) | *Emkay's Quest* – the big one: a fairytale land where the stories are getting mixed up |
 | [ovos-adventure-plugin-sunken-ship](https://github.com/emkay-voice/ovos-adventure-plugin-sunken-ship) | *The Sunken Ship* – Åke Forslund's Underwater Adventure from the Mycroft days, reworked |
 | [ovos-adventure-plugin-night-watch](https://github.com/emkay-voice/ovos-adventure-plugin-night-watch) | *The Night Watch* – a museum where the exhibits wake up at midnight |
