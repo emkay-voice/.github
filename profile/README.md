@@ -46,8 +46,8 @@ places – ⚙ → *Where should Emkay think?*: on the device, in the house with
 Wikidata, the horoscope and the OpenVoiceOS blog are read aloud, and Emkay has started making
 music: it sings – autotuned onto the melody, with a band behind it – plays karaoke, and leads a
 jam band by voice, all made on the device. And it plays games: voice adventures – like
-*Emkay in Space* and the big *Emkay's Quest* – and two games of another kind, *Pixman* and *Star
-Patrol*, with pictures on the screen and the jam band playing along.
+*Emkay in Space* and the big *Emkay's Quest* – and games of another kind, *Pixman*, *Star
+Patrol* and *Draw and Guess*, with pictures on the screen and the jam band playing along.
 
 ### Home Assistant
 
@@ -267,6 +267,7 @@ first, and *stop* saves it.
 | [ovos-adventure-plugin-cloak-of-darkness](https://github.com/emkay-voice/ovos-adventure-plugin-cloak-of-darkness), [-colossal-cave](https://github.com/emkay-voice/ovos-adventure-plugin-colossal-cave) | two classics: *Cloak of Darkness* and *Colossal Cave* |
 | [ovos-skill-pixman](https://github.com/emkay-voice/ovos-skill-pixman) | a maze game, turn by turn: you say *left*, Pixman walks and eats the golden dots, then the ghosts take their steps |
 | [ovos-skill-star-patrol](https://github.com/emkay-voice/ovos-skill-star-patrol) | the 1971 space game by voice: command the starship Emkay against the Krakons – *shields 500*, *torpedo course 3* |
+| [ovos-skill-drawing](https://github.com/emkay-voice/ovos-skill-drawing) | draw and guess: Emkay draws a line at a time and you guess – *no*, *nope*, *close!* – over 200 drawings; and a drawing teacher that draws one part at a time while you draw along |
 
 ### Stories and reading
 
