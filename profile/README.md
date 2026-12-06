@@ -89,6 +89,14 @@ your devices through My Emkay; the household's live in Emkay Home, alongside you
 from where they already are – sources are plugins, starting with calendar addresses (ICS) such as
 the school's, the sports club's or the bin collection.
 
+### Who is home
+
+"Who is home?", "is the internet down?", "is the printer on the network?" – Emkay Home looks at
+the house's network, which a browser can't. Follow the phones that go with a person, give each the
+name the family uses, and Emkay knows when someone comes home or leaves – and so can a skill made in
+Emkay Blocks. When the internet goes, it says whether it is the router or the provider. Nothing is
+followed until you choose it, and nothing is sent out.
+
 ### Sharing in the house
 
 Each Emkay thinks for itself, but can borrow from another device in the house what a browser
@@ -217,6 +225,7 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-peer-persona-plugin](https://github.com/emkay-voice/ovos-peer-persona-plugin) | a persona another device lends through peers – the house's larger assistant – as one of your own |
 | [ovos-media-provider-ha-music](https://github.com/emkay-voice/ovos-media-provider-ha-music) | Music Assistant through Home Assistant: "play Kim Larsen in the living room" – nothing to set up, it uses the link to Home Assistant the device already has |
 | [ovos-network-log](https://github.com/emkay-voice/ovos-network-log) | a network log for any OpenVoiceOS: every request – when, where, who asked, never what |
+| [ovos-PHAL-plugin-network-scanner](https://github.com/emkay-voice/ovos-PHAL-plugin-network-scanner) | what is on the network, who is home and whether the internet works – mDNS and the neighbour table, the devices you choose followed by MAC, `ovos.presence.*` and `ovos.internet.*` on the bus; no root, nothing sent out |
 | [ovos-PHAL-plugin-netpolicy](https://github.com/emkay-voice/ovos-PHAL-plugin-netpolicy) | per-service network policy – direct or blocked per service, and local only (first alpha) |
 
 ### OVOS skills
@@ -238,6 +247,7 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-skill-jamband](https://github.com/emkay-voice/ovos-skill-jamband) | a band you lead with your voice: drums, then bass, then the whole band, in any style and key |
 | [ovos-skill-music-teacher](https://github.com/emkay-voice/ovos-skill-music-teacher) | piano, guitar and bass lessons: it shows you, plays it, listens to you play and tells you what was right; a tuner, and a course per instrument |
 | [ovos-skill-my-devices](https://github.com/emkay-voice/ovos-skill-my-devices) | your other devices by voice: "sync with my other devices", "when did you last sync?", "which devices are you together with?" |
+| [ovos-skill-network-scanner](https://github.com/emkay-voice/ovos-skill-network-scanner) | who is home, is the internet down (router or provider), is the printer on the network – and said out loud when it happens |
 | [ovos-skill-intercom](https://github.com/emkay-voice/ovos-skill-intercom) | spoken messages to another OVOS device in the house, with a spoken reply |
 | [ovos-skill-hygge](https://github.com/emkay-voice/ovos-skill-hygge) | something cosy on the screen when nothing else is going on – xfishtank's fish, a candle, the advent wreath, snow, northern lights – stepping aside the moment you speak |
 | [ovos-skill-nato-alphabet](https://github.com/emkay-voice/ovos-skill-nato-alphabet) | spells words with the NATO alphabet – Alpha, Bravo, Charlie… |
