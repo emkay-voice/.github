@@ -60,10 +60,12 @@ OpenVoiceOS.
 
 ### The home
 
-Every brand in the house in one home, by voice: IKEA DIRIGERA, Philips Hue, Shelly and Home Assistant
-side by side – lights, heat, blinds and what's happening – and everything stays in the house. "Turn off
-the light" means the room the Emkay stands in; with two ceiling lamps it asks which one; water and smoke
-are always said, on every Emkay. Rooms, names and pairing on the control panel's page *Home*. It runs in
+Every brand in the house in one home, by voice: IKEA DIRIGERA, Philips Hue, Shelly, openHAB, Homey Pro,
+Hubitat, Zigbee2MQTT, LK IHC and Home Assistant side by side – lights, heat, blinds and what's happening –
+and everything stays in the house. "Turn off the light" means the room the Emkay stands in; with two
+ceiling lamps it asks which one; water and smoke are always said, on every Emkay. Every brand comes with
+Emkay Home: on the control panel's page *Home* you find and pair your hub, or choose it and fill in its
+address and key – no settings files. Rooms and names on the same page. It runs in
 Emkay Home, and works on any OpenVoiceOS. It is not a new Home Assistant: no dashboards or automations in
 it – automations you make yourself, as a skill, in Emkay Blocks.
 
@@ -126,6 +128,11 @@ HiveMind satellite.
 | [ovos-home-plugin-dirigera](https://github.com/emkay-voice/ovos-home-plugin-dirigera) | IKEA DIRIGERA: lights, outlets, blinds, air purifiers, sensors, remotes, rooms and scenes – paired with the hub's button |
 | [ovos-home-plugin-hue](https://github.com/emkay-voice/ovos-home-plugin-hue) | Philips Hue: lights with colour, rooms, scenes, sensors and switches, over the bridge's own local API |
 | [ovos-home-plugin-shelly](https://github.com/emkay-voice/ovos-home-plugin-shelly) | Shelly: relays, plugs, dimmers, covers and sensors behind the switches you already have – found on the network |
+| [ovos-home-plugin-openhab](https://github.com/emkay-voice/ovos-home-plugin-openhab) | openHAB: its semantic model – locations, equipment and points – over its REST API and event stream; found on the network |
+| [ovos-home-plugin-homey](https://github.com/emkay-voice/ovos-home-plugin-homey) | Homey Pro: its devices and zones, over the local Web API with an API key |
+| [ovos-home-plugin-hubitat](https://github.com/emkay-voice/ovos-home-plugin-hubitat) | Hubitat Elevation: the devices you give Maker API, with their rooms – Maker API and the hub's event socket |
+| [ovos-home-plugin-zigbee2mqtt](https://github.com/emkay-voice/ovos-home-plugin-zigbee2mqtt) | Zigbee2MQTT: Zigbee lights, sensors, remotes and group scenes without the vendors' bridges, over your own MQTT broker |
+| [ovos-home-plugin-ihc](https://github.com/emkay-voice/ovos-home-plugin-ihc) | LK IHC: the lights, outlets and sensors of an IHC installation, with the project's rooms |
 | [ovos-home-plugin-demo](https://github.com/emkay-voice/ovos-home-plugin-demo) | a demo house that isn't there – for trying it, tests, Emkay Dev and skill makers |
 
 ### Calendar, lists and schedules
