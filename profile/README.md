@@ -276,11 +276,12 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 
 Patient teachers by voice, all built the same way on one shared library: I show you, we do one
 together, you practise – with homework help and answers to questions in the pipeline. Concepts being
-tried out ([the manual's chapter](https://emkay.ai/manual/11-learning.html)).
+tried out ([the manual's chapter](https://emkay.ai/manual/11-learning.html)). Most have a guide for teachers
+and parents in `docs/guide`, also as a PDF.
 
 | Repository | What it is |
 |---|---|
-| [ovos-skill-math-teacher](https://github.com/emkay-voice/ovos-skill-math-teacher) | maths from counting in pre-school to equations in grade 9 – over 50 topics in levels, written on the screen as by hand, homework help with the child's own problem, and a [guide for teachers and parents](https://github.com/emkay-voice/ovos-skill-math-teacher/blob/main/docs/guide/README.md) |
+| [ovos-skill-math-teacher](https://github.com/emkay-voice/ovos-skill-math-teacher) | maths from counting in pre-school to equations in grade 9 – over 50 topics in levels, written on the screen as by hand, homework help with the child's own problem, and a guide for teachers and parents |
 | [ovos-skill-reading-teacher](https://github.com/emkay-voice/ovos-skill-reading-teacher) | learning to read and spell: sound games with no screen – rhymes, syllables, sounds, blending – then letters, reading aloud, dictation and spelling rules |
 | [ovos-skill-language-teacher](https://github.com/emkay-voice/ovos-skill-language-teacher) | this week's words heard both ways, a basic course, pronunciation and spelling, and an offline dictionary – any Emkay language |
 | [ovos-skill-ai-teacher](https://github.com/emkay-voice/ovos-skill-ai-teacher) | how AI works, privacy online and checking sources – with the assistant itself as the textbook, live through Emkay's x-ray |
