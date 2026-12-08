@@ -106,12 +106,13 @@ HiveMind satellite.
 
 ### Emkay teaches
 
-Not just games with a school theme: patient teachers by voice for **maths, reading, languages, AI
-and code**. Emkay shows how, does one together with the child, lets them practise, explains the
+Not just games with a school theme: patient teachers by voice for **maths, reading, languages, AI,
+code, copyright and religion** – and calm talks about the brain, children's rights and the body. Emkay shows how, does one together with the child, lets them practise, explains the
 mistake and brings the topic back a few days later so it sticks – each child at their own level,
 grade by grade from pre-school to grade 10, with guides for parents and school teachers to check it
 by. Or ask it for **homework help** ("how do I work out 47 times 23?") or a **teacher's answer**
-("what is a denominator?"). Learners and their progress stay on the device. The teachers are
+("what is a denominator?"). Every teacher has a safety layer for when a child tells something
+serious, and a calm mode for children who need it. Learners and their progress stay on the device. The teachers are
 concepts being tried out – read [Learning with Emkay](https://emkay.ai/manual/11-learning.html).
 
 ## Repositories
@@ -211,6 +212,9 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-skill-radio-example](https://github.com/emkay-voice/ovos-skill-radio-example) | your own radio – stations played with the media player (OCP) |
 | [ovos-skill-hints-example](https://github.com/emkay-voice/ovos-skill-hints-example) | a fallback skill that suggests the sentence you may have meant |
 | [ovos-skill-common-reading-example](https://github.com/emkay-voice/ovos-skill-common-reading-example) | a reading provider: RSS and HTML scraping, caching, translation |
+| [ovos-skill-adventure-example](https://github.com/emkay-voice/ovos-skill-adventure-example) | a little voice adventure made of blocks – the elves' workshop – played by the adventure engine |
+| [ovos-skill-cloak-of-darkness-example](https://github.com/emkay-voice/ovos-skill-cloak-of-darkness-example) | the classic *Cloak of Darkness* made of blocks |
+| [ovos-skill-home-example](https://github.com/emkay-voice/ovos-skill-home-example) | your own home automations with the home blocks – welcome home, good night, a humid bathroom |
 | [ovos-phal-plugin-quiet-hours-example](https://github.com/emkay-voice/ovos-phal-plugin-quiet-hours-example) | a PHAL plugin: the voice down in the evening, up in the morning |
 
 ### OVOS plugins (made for Emkay, usable anywhere)
@@ -234,6 +238,10 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-PHAL-plugin-peers](https://github.com/emkay-voice/ovos-PHAL-plugin-peers) | devices that each think for themselves but borrow from each other what they can't do – the home's lights, a MIDI keyboard – on the LAN only, no server (alpha) |
 | [ovos-peer-persona-plugin](https://github.com/emkay-voice/ovos-peer-persona-plugin) | a persona another device lends through peers – the house's larger assistant – as one of your own |
 | [ovos-media-provider-ha-music](https://github.com/emkay-voice/ovos-media-provider-ha-music) | Music Assistant through Home Assistant: "play Kim Larsen in the living room" – nothing to set up, it uses the link to Home Assistant the device already has |
+| [ovos-PHAL-plugin-media-output](https://github.com/emkay-voice/ovos-PHAL-plugin-media-output) | the house's speakers, room by room – Chromecast, DLNA, Snapcast and Home Assistant media players behind one bus contract |
+| [ovos-media-output-plugin-cast](https://github.com/emkay-voice/ovos-media-output-plugin-cast), [-snapcast](https://github.com/emkay-voice/ovos-media-output-plugin-snapcast), [-ha](https://github.com/emkay-voice/ovos-media-output-plugin-ha) | the speaker brands for it: Chromecast and DLNA, Snapcast groups, Home Assistant's media players |
+| [ovos-PHAL-plugin-media-lender](https://github.com/emkay-voice/ovos-PHAL-plugin-media-lender) | a search of this device's media – NAS, radio, YouTube, SoundCloud – for other devices to play, lent with peers |
+| [ovos-media-provider-peer](https://github.com/emkay-voice/ovos-media-provider-peer) | the house's media as this device's own OCP results, borrowed with peers and played here |
 | [ovos-network-log](https://github.com/emkay-voice/ovos-network-log) | a network log for any OpenVoiceOS: every request – when, where, who asked, never what |
 | [ovos-PHAL-plugin-network-scanner](https://github.com/emkay-voice/ovos-PHAL-plugin-network-scanner) | what is on the network, who is home and whether the internet works – mDNS and the neighbour table, the devices you choose followed by MAC, `ovos.presence.*` and `ovos.internet.*` on the bus; no root, nothing sent out |
 | [ovos-PHAL-plugin-netpolicy](https://github.com/emkay-voice/ovos-PHAL-plugin-netpolicy) | per-service network policy – direct or blocked per service, and local only (first alpha) |
@@ -249,6 +257,7 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-skill-autovolume](https://github.com/emkay-voice/ovos-skill-autovolume) | auto volume by voice: on and off, how it stands, forget what it has learned |
 | [ovos-skill-wikidata](https://github.com/emkay-voice/ovos-skill-wikidata) | short, current facts from Wikidata – who leads a country, capitals, population, birthdays, where places are; no keys |
 | [ovos-skill-wiki-offline](https://github.com/emkay-voice/ovos-skill-wiki-offline) | fully offline general knowledge: Wikipedia's ~10,000 vital articles |
+| [ovos-skill-fallback-learn](https://github.com/emkay-voice/ovos-skill-fallback-learn) | teach the assistant answers: it asks about what it couldn't answer and remembers what you tell it – on all your devices |
 | [ovos-skill-geography](https://github.com/emkay-voice/ovos-skill-geography) | capitals, continents, borders, area, currency and languages of the 194 UN member states – fully offline, with the country on a map |
 | [ovos-skill-geometry](https://github.com/emkay-voice/ovos-skill-geometry) | shapes and terms, formulas and Pythagoras, recited and worked out – with the figure on the screen |
 | [ovos-skill-calculator](https://github.com/emkay-voice/ovos-skill-calculator) | a calculator: arithmetic, percentages, squares and roots – fully offline |
@@ -275,8 +284,14 @@ tried out ([the manual's chapter](https://emkay.ai/manual/11-learning.html)).
 | [ovos-skill-reading-teacher](https://github.com/emkay-voice/ovos-skill-reading-teacher) | learning to read and spell: sound games with no screen – rhymes, syllables, sounds, blending – then letters, reading aloud, dictation and spelling rules |
 | [ovos-skill-language-teacher](https://github.com/emkay-voice/ovos-skill-language-teacher) | this week's words heard both ways, a basic course, pronunciation and spelling, and an offline dictionary – any Emkay language |
 | [ovos-skill-ai-teacher](https://github.com/emkay-voice/ovos-skill-ai-teacher) | how AI works, privacy online and checking sources – with the assistant itself as the textbook, live through Emkay's x-ray |
-| [blocks – Learn to code](https://github.com/emkay-voice/blocks/blob/main/learn/README.md) | the Code Teacher: program the assistant itself, lesson by lesson in Emkay Blocks, then in Python in Emkay Code – Emkay checks your solution by talking to it |
-| [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core) | the shared library behind the teachers: lessons, levels and curriculum maps, learners, the board, the progress report – a new teacher is engines plus content |
+| [ovos-skill-code-teacher](https://github.com/emkay-voice/ovos-skill-code-teacher) | programming by voice – loops, if, variables, functions, reading Python – answering "what is a loop?" and opening the lesson in Emkay Blocks |
+| [ovos-skill-copyright-teacher](https://github.com/emkay-voice/ovos-skill-copyright-teacher) | copyright, licences and free software: "may I use it?", public domain, Creative Commons, gratis vs. free, copyleft – always saying where the answer applies |
+| [ovos-skill-religion-teacher](https://github.com/emkay-voice/ovos-skill-religion-teacher) | religions and worldviews side by side – festivals, symbols, buildings, the same story in three religions; describing, never preaching (not reviewed yet) |
+| [ovos-skill-brain-teacher](https://github.com/emkay-voice/ovos-skill-brain-teacher) | *Me and my brain* – sleep, feelings, all brains are different, and autism and ADHD at a child's level, with parts for parents and adults (not reviewed yet) |
+| [ovos-skill-rights-teacher](https://github.com/emkay-voice/ovos-skill-rights-teacher) | children's rights for children: my body is mine, good and bad secrets, safe grown-ups, the UN Convention – and for grown-ups (not reviewed yet) |
+| [ovos-skill-body-teacher](https://github.com/emkay-voice/ovos-skill-body-teacher) | the body, boundaries and families, as in school – off until a parent turns it on (a draft, not reviewed yet) |
+| [blocks – Learn to code](https://github.com/emkay-voice/blocks/blob/main/learn/README.md) | the Code Teacher's lessons: program the assistant itself, lesson by lesson in Emkay Blocks, then in Python in Emkay Code – Emkay checks your solution by talking to it |
+| [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core) | the shared library behind the teachers: lessons and talks, levels and curriculum maps, learners, the board, the progress report and the staff room, the safety layer and calm mode – a new teacher is engines plus content |
 | [ovos-patient-listening](https://github.com/emkay-voice/ovos-patient-listening) | hear a late answer without the wake word, the OVOS way – for teachers, board games and quizzes |
 | [ovos-teacher-data-wiktionary](https://github.com/emkay-voice/ovos-teacher-data-wiktionary), [-tatoeba](https://github.com/emkay-voice/ovos-teacher-data-tatoeba), [-pictures](https://github.com/emkay-voice/ovos-teacher-data-pictures) | offline data for the teachers, each with its own licence: words, example sentences and pictures |
 
@@ -312,6 +327,12 @@ first, and *stop* saves it.
 | [ovos-skill-pixman](https://github.com/emkay-voice/ovos-skill-pixman) | a maze game, turn by turn: you say *left*, Pixman walks and eats the golden dots, then the ghosts take their steps |
 | [ovos-skill-star-patrol](https://github.com/emkay-voice/ovos-skill-star-patrol) | the 1971 space game by voice: command the starship Emkay against the Krakons – *shields 500*, *torpedo course 3* |
 | [ovos-skill-drawing](https://github.com/emkay-voice/ovos-skill-drawing) | draw and guess: Emkay draws a line at a time and you guess – *no*, *nope*, *close!* – over 200 drawings; and a drawing teacher that draws one part at a time while you draw along |
+| [ovos-skill-code-breaker](https://github.com/emkay-voice/ovos-skill-code-breaker) | crack Emkay's secret colour code by voice, or let Emkay crack yours |
+| [ovos-skill-ludo](https://github.com/emkay-voice/ovos-skill-ludo) | Ludo on your own board: say your moves, Emkay keeps the board and the rules and can join as a player |
+| [ovos-skill-kalaha](https://github.com/emkay-voice/ovos-skill-kalaha) | Kalaha on your own board: Emkay shows where the stones go and plays the other side |
+| [ovos-skill-yatzy](https://github.com/emkay-voice/ovos-skill-yatzy) | Yatzy with your own dice or Emkay's |
+| [ovos-skill-chess](https://github.com/emkay-voice/ovos-skill-chess) | chess against Emkay, with its own engine |
+| [ovos-skill-checkers](https://github.com/emkay-voice/ovos-skill-checkers), [-mill](https://github.com/emkay-voice/ovos-skill-mill), [-reversi](https://github.com/emkay-voice/ovos-skill-reversi), [-four-in-a-row](https://github.com/emkay-voice/ovos-skill-four-in-a-row), [-backgammon](https://github.com/emkay-voice/ovos-skill-backgammon), [-snakes-and-ladders](https://github.com/emkay-voice/ovos-skill-snakes-and-ladders) | more board games against or with Emkay: checkers, Nine Men's Morris, reversi, four in a row, backgammon, snakes and ladders |
 
 ### Stories and reading
 
