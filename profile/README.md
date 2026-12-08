@@ -5,7 +5,7 @@
 <p align="center"><b>A stock <a href="https://openvoiceos.org">OpenVoiceOS</a> voice assistant, running in your browser.</b><br>
 Phone, tablet, TV or a Raspberry Pi in kiosk mode – nothing to install.</p>
 
-<p align="center"><a href="https://app.emkay.ai/"><b>Open Emkay</b></a> · <a href="https://emkay.ai/">emkay.ai</a> · <a href="https://emkay.ai/manual/">Manual</a> · <a href="https://emkay.ai/home/">Emkay Home</a> · <a href="https://store.emkay.ai/">Skill store</a> · <a href="https://my.emkay.ai/">My Emkay</a> · <a href="https://dev.emkay.ai/">Emkay Dev</a> · <a href="https://blocks.emkay.ai/">Emkay Blocks</a> · <a href="https://github.com/emkay-voice/emkay">Source</a> · <a href="https://huggingface.co/Emkay-Voice">Models</a></p>
+<p align="center"><a href="https://app.emkay.ai/"><b>Open Emkay</b></a> · <a href="https://emkay.ai/">emkay.ai</a> · <a href="https://emkay.ai/manual/">Manual</a> · <a href="https://emkay.ai/teachers/">Teachers</a> · <a href="https://emkay.ai/home/">Emkay Home</a> · <a href="https://store.emkay.ai/">Skill store</a> · <a href="https://my.emkay.ai/">My Emkay</a> · <a href="https://dev.emkay.ai/">Emkay Dev</a> · <a href="https://blocks.emkay.ai/">Emkay Blocks</a> · <a href="https://github.com/emkay-voice/emkay">Source</a> · <a href="https://huggingface.co/Emkay-Voice">Models</a></p>
 
 ---
 
@@ -103,6 +103,16 @@ Each Emkay thinks for itself, but can borrow from another device in the house wh
 can't do – the home's lights, a MIDI keyboard, or the house's larger assistant once you turn it on –
 over the local network only, with no server. A middle way between an Emkay on its own and a
 HiveMind satellite.
+
+### Emkay teaches
+
+Not just games with a school theme: patient teachers by voice for **maths, reading, languages, AI
+and code**. Emkay shows how, does one together with the child, lets them practise, explains the
+mistake and brings the topic back a few days later so it sticks – each child at their own level,
+grade by grade from pre-school to grade 10, with guides for parents and school teachers to check it
+by. Or ask it for **homework help** ("how do I work out 47 times 23?") or a **teacher's answer**
+("what is a denominator?"). Learners and their progress stay on the device. The teachers are
+concepts being tried out – read [Learning with Emkay](https://emkay.ai/manual/11-learning.html).
 
 ## Repositories
 
@@ -253,9 +263,26 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-skill-nato-alphabet](https://github.com/emkay-voice/ovos-skill-nato-alphabet) | spells words with the NATO alphabet – Alpha, Bravo, Charlie… |
 | [ovos-skill-morse-code](https://github.com/emkay-voice/ovos-skill-morse-code) | text to and from Morse code, played as beeps |
 
+### Teachers
+
+Patient teachers by voice, all built the same way on one shared library: I show you, we do one
+together, you practise – with homework help and answers to questions in the pipeline. Concepts being
+tried out ([the manual's chapter](https://emkay.ai/manual/11-learning.html)).
+
+| Repository | What it is |
+|---|---|
+| [ovos-skill-math-teacher](https://github.com/emkay-voice/ovos-skill-math-teacher) | maths from counting in pre-school to equations in grade 9 – over 50 topics in levels, written on the screen as by hand, homework help with the child's own problem, and a [guide for teachers and parents](https://github.com/emkay-voice/ovos-skill-math-teacher/blob/main/docs/guide/README.md) |
+| [ovos-skill-reading-teacher](https://github.com/emkay-voice/ovos-skill-reading-teacher) | learning to read and spell: sound games with no screen – rhymes, syllables, sounds, blending – then letters, reading aloud, dictation and spelling rules |
+| [ovos-skill-language-teacher](https://github.com/emkay-voice/ovos-skill-language-teacher) | this week's words heard both ways, a basic course, pronunciation and spelling, and an offline dictionary – any Emkay language |
+| [ovos-skill-ai-teacher](https://github.com/emkay-voice/ovos-skill-ai-teacher) | how AI works, privacy online and checking sources – with the assistant itself as the textbook, live through Emkay's x-ray |
+| [blocks – Learn to code](https://github.com/emkay-voice/blocks/blob/main/learn/README.md) | the Code Teacher: program the assistant itself, lesson by lesson in Emkay Blocks, then in Python in Emkay Code – Emkay checks your solution by talking to it |
+| [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core) | the shared library behind the teachers: lessons, levels and curriculum maps, learners, the board, the progress report – a new teacher is engines plus content |
+| [ovos-patient-listening](https://github.com/emkay-voice/ovos-patient-listening) | hear a late answer without the wake word, the OVOS way – for teachers, board games and quizzes |
+| [ovos-teacher-data-wiktionary](https://github.com/emkay-voice/ovos-teacher-data-wiktionary), [-tatoeba](https://github.com/emkay-voice/ovos-teacher-data-tatoeba), [-pictures](https://github.com/emkay-voice/ovos-teacher-data-pictures) | offline data for the teachers, each with its own licence: words, example sentences and pictures |
+
 ### Learn and practice
 
-Emkay as a teacher: it talks you through it, shows it on the screen and – where it fits – plays along.
+Emkay as a coach: it talks you through it, shows it on the screen and – where it fits – plays along. And the practice skills: quizzes rather than teachers.
 
 | Repository | What it is |
 |---|---|
