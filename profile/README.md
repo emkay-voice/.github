@@ -107,13 +107,17 @@ HiveMind satellite.
 ### Emkay teaches
 
 Not just games with a school theme: patient teachers by voice for **maths, reading, languages, AI,
-code, copyright, religion and cooking** – and calm talks about the brain, children's rights and the body. Emkay shows how, does one together with the child, lets them practise, explains the
-mistake and brings the topic back a few days later so it sticks – each child at their own level,
-grade by grade from pre-school to grade 10, with guides for parents and school teachers to check it
-by. Or ask it for **homework help** ("how do I work out 47 times 23?") or a **teacher's answer**
-("what is a denominator?"). Every teacher has a safety layer for when a child tells something
-serious, and a calm mode for children who need it. Learners and their progress stay on the device. The teachers are
-concepts being tried out – most are in the [store](https://store.emkay.ai/), the ones not reviewed yet marked so there – read [Learning with Emkay](https://emkay.ai/manual/11-learning.html).
+code, copyright, religion, cooking, science, health and teeth** – and calm talks about the brain,
+children's rights and the body. They are also what Emkay knows: ask what a fraction is, and you don't
+get a line from a lexicon – the teacher explains it at your level and shows it on the board. Emkay
+shows how, does one together with you, lets you practise, explains the mistake and brings the topic
+back a few days later so it sticks – everyone at their own level, grade by grade from pre-school to
+grade 10, with guides for parents and school teachers to check it by. Or ask it for **homework help**
+("how do I work out 47 times 23?"). Every teacher has a safety layer for when someone tells something
+serious, and a calm mode for anyone who needs it. Learners and their progress stay on the device. All
+the teachers are in the [store](https://store.emkay.ai/) or will be very soon, and **none of them has
+been reviewed by people who know the field yet** – read [Learning with Emkay](https://emkay.ai/manual/11-learning.html)
+and [the teachers](https://emkay.ai/teachers/).
 
 ## Repositories
 
@@ -275,8 +279,8 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 ### Teachers
 
 Patient teachers by voice, all built the same way on one shared library: I show you, we do one
-together, you practise – with homework help and answers to questions in the pipeline. Concepts being
-tried out ([the manual's chapter](https://emkay.ai/manual/11-learning.html)). Most have a guide for teachers
+together, you practise – with homework help and answers to questions in the pipeline. All in the store
+or coming very soon, none reviewed by people who know the field yet ([the manual's chapter](https://emkay.ai/manual/11-learning.html)). Most have a guide for teachers
 and parents in `docs/guide`, also as a PDF.
 
 | Repository | What it is |
@@ -289,14 +293,17 @@ and parents in `docs/guide`, also as a PDF.
 | [ovos-skill-copyright-teacher](https://github.com/emkay-voice/ovos-skill-copyright-teacher) | copyright, licences and free software: "may I use it?", public domain, Creative Commons, gratis vs. free, copyleft – always saying where the answer applies |
 | [ovos-skill-religion-teacher](https://github.com/emkay-voice/ovos-skill-religion-teacher) | religions and worldviews side by side – festivals, symbols, buildings, the same story in three religions; describing, never preaching (not reviewed yet) |
 | [ovos-skill-cooking-teacher](https://github.com/emkay-voice/ovos-skill-cooking-teacher) | safe in the kitchen, clean hands, the food groups, measuring – and a recipe from the recipe helper cooked together, step by step; nutrition from the national food table nearest your language (not reviewed yet) |
+| [ovos-skill-science-teacher](https://github.com/emkay-voice/ovos-skill-science-teacher) | physics and chemistry worked out together – Ohm's law with the circuit on the board, weight on other worlds, the periodic table, float or sink, pH, temperature, energy and pressure – and experiments at home with things from the kitchen (not reviewed yet) |
+| [ovos-skill-health-teacher](https://github.com/emkay-voice/ovos-skill-health-teacher) | hygiene, germs, illness and medicine – a hand washing buddy, coughing into your sleeve, vaccines; never doses or diagnoses, always where to call (not reviewed yet) |
+| [ovos-skill-tooth-teacher](https://github.com/emkay-voice/ovos-skill-tooth-teacher) | a brushing buddy – two minutes with music and a mouth that lights up where to brush – and talks about teeth, bacteria and sugar (not reviewed yet) |
 | [ovos-skill-brain-teacher](https://github.com/emkay-voice/ovos-skill-brain-teacher) | *Me and my brain* – sleep, feelings, all brains are different, and autism and ADHD at a child's level, with parts for parents and adults (not reviewed yet) |
 | [ovos-skill-rights-teacher](https://github.com/emkay-voice/ovos-skill-rights-teacher) | children's rights for children: my body is mine, good and bad secrets, safe grown-ups, the UN Convention – and for grown-ups (not reviewed yet) |
-| [ovos-skill-body-teacher](https://github.com/emkay-voice/ovos-skill-body-teacher) | the body, boundaries and families, as in school – off until a parent turns it on (a draft, not reviewed yet) |
+| [ovos-skill-body-teacher](https://github.com/emkay-voice/ovos-skill-body-teacher) | the body, boundaries and families, as in school – off until a grown-up in the home turns it on (a draft, not reviewed yet) |
 | [blocks – Learn to code](https://github.com/emkay-voice/blocks/blob/main/learn/README.md) | the Code Teacher's lessons: program the assistant itself, lesson by lesson in Emkay Blocks, then in Python in Emkay Code – Emkay checks your solution by talking to it |
 | [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core) | the shared library behind the teachers: lessons and talks, levels and curriculum maps, learners, the board, the progress report and the staff room, the safety layer and calm mode – a new teacher is engines plus content |
 | [ovos-patient-listening](https://github.com/emkay-voice/ovos-patient-listening) | hear a late answer without the wake word, the OVOS way – for teachers, board games and quizzes |
 | [ovos-teacher-data-wiktionary](https://github.com/emkay-voice/ovos-teacher-data-wiktionary), [-tatoeba](https://github.com/emkay-voice/ovos-teacher-data-tatoeba), [-pictures](https://github.com/emkay-voice/ovos-teacher-data-pictures) | offline data for the teachers, each with its own licence: words, example sentences and pictures |
-| [ovos-teacher-data-food-se](https://github.com/emkay-voice/ovos-teacher-data-food-se), [-no](https://github.com/emkay-voice/ovos-teacher-data-food-no), [-gb](https://github.com/emkay-voice/ovos-teacher-data-food-gb), [-fr](https://github.com/emkay-voice/ovos-teacher-data-food-fr) | the national food tables for the Cooking Teacher – Livsmedelsverket, Matvaretabellen, CoFID and Ciqual – each with its own licence and licence notes |
+| [ovos-teacher-data-food-dk](https://github.com/emkay-voice/ovos-teacher-data-food-dk), [-se](https://github.com/emkay-voice/ovos-teacher-data-food-se), [-no](https://github.com/emkay-voice/ovos-teacher-data-food-no), [-gb](https://github.com/emkay-voice/ovos-teacher-data-food-gb), [-fr](https://github.com/emkay-voice/ovos-teacher-data-food-fr) | the national food tables for the Cooking Teacher – Frida, Livsmedelsverket, Matvaretabellen, CoFID and Ciqual – each with its own licence and licence notes |
 
 ### Learn and practice
 
