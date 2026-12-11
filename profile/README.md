@@ -316,8 +316,8 @@ Emkay as a coach: it talks you through it, shows it on the screen and – where 
 | [ovos-skill-math-practice](https://github.com/emkay-voice/ovos-skill-math-practice) | counting, times tables and arithmetic quizzes, written on a board with dots to count |
 | [ovos-skill-geography-practice](https://github.com/emkay-voice/ovos-skill-geography-practice) | capitals, continents and borders – quizzes and lessons with maps and flags, and a map and a flag quiz |
 | [ovos-skill-geometry-practice](https://github.com/emkay-voice/ovos-skill-geometry-practice) | shapes, area, perimeter and Pythagoras – quizzes and lessons with the figures on the screen |
-| [ovos-skill-science-practice](https://github.com/emkay-voice/ovos-skill-science-practice) | science facts and quizzes – the periodic table, the solar system (idea stage) |
-| [ovos-skill-trivia-quiz](https://github.com/emkay-voice/ovos-skill-trivia-quiz) | a trivia quiz game (idea stage) |
+| [ovos-skill-science-practice](https://github.com/emkay-voice/ovos-skill-science-practice) | science by voice – the periodic table, the planets, physical constants, atoms, electricity, density, sound, motion, energy and temperature: ask a fact, let Emkay teach you, then a quiz on just that; offline, in all of Emkay's languages |
+| [ovos-skill-trivia-quiz](https://github.com/emkay-voice/ovos-skill-trivia-quiz) | a general-knowledge game – ten questions about art, books, music, geography, nature, everyday things and Emkay itself, three options each; offline, in all of Emkay's languages |
 
 ### Games and adventures
 
