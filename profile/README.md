@@ -5,7 +5,7 @@
 <p align="center"><b>A stock <a href="https://openvoiceos.org">OpenVoiceOS</a> voice assistant, running in your browser.</b><br>
 Phone, tablet, TV or a Raspberry Pi in kiosk mode – nothing to install.</p>
 
-<p align="center"><a href="https://app.emkay.ai/"><b>Open Emkay</b></a> · <a href="https://emkay.ai/">emkay.ai</a> · <a href="https://emkay.ai/manual/">Manual</a> · <a href="https://emkay.ai/teachers/">Teachers</a> · <a href="https://emkay.ai/home/">Emkay Home</a> · <a href="https://store.emkay.ai/">Skill store</a> · <a href="https://my.emkay.ai/">My Emkay</a> · <a href="https://dev.emkay.ai/">Emkay Dev</a> · <a href="https://blocks.emkay.ai/">Emkay Blocks</a> · <a href="https://github.com/emkay-voice/emkay">Source</a> · <a href="https://huggingface.co/Emkay-Voice">Models</a></p>
+<p align="center"><a href="https://app.emkay.ai/"><b>Open Emkay</b></a> · <a href="https://emkay.ai/">emkay.ai</a> · <a href="https://emkay.ai/manual/">Manual</a> · <a href="https://emkay.ai/teachers/">Teachers</a> · <a href="https://emkay.ai/home/">Emkay Home</a> · <a href="https://store.emkay.ai/">Skill store</a> · <a href="https://my.emkay.ai/">My Emkay</a> · <a href="https://dev.emkay.ai/">Emkay Dev</a> · <a href="https://blocks.emkay.ai/">Emkay Blocks</a> · <a href="https://dev.emkay.ai/terminal/">Emkay Terminal</a> · <a href="https://github.com/emkay-voice/emkay">Source</a> · <a href="https://huggingface.co/Emkay-Voice">Models</a></p>
 
 ---
 
@@ -86,8 +86,9 @@ skills and settings, in any browser, with no account.
 The family's calendar, the shopping list and the school week, by voice: "what are we doing
 today?", "put milk on the shopping list", "what does Emil have tomorrow?". Yours follow you to all
 your devices through My Emkay; the household's live in Emkay Home, alongside yours. Calendars come
-from where they already are – sources are plugins, starting with calendar addresses (ICS) such as
-the school's, the sports club's or the bin collection.
+from where they already are – sources are plugins: calendar addresses (ICS) such as the school's,
+the sports club's or the bin collection, a CalDAV server (Nextcloud, iCloud, Fastmail …), or
+everything Home Assistant already has – Google, Microsoft 365, Todoist, Bring!.
 
 ### Who is home
 
@@ -133,6 +134,7 @@ and [the teachers](https://emkay.ai/teachers/).
 | [store](https://github.com/emkay-voice/store) | the Emkay skill store, [store.emkay.ai](https://store.emkay.ai/) – complete, working skills only, tested every night, installed straight into your Emkay |
 | [emkay-voice.github.io](https://github.com/emkay-voice/emkay-voice.github.io) | the project page, [emkay.ai](https://emkay.ai/) |
 | [media](https://github.com/emkay-voice/media) | Emkay's videos and recordings – the promo film, demos and Emkay's songs – and how they are made ([emkay.ai/media](https://emkay.ai/media/)) |
+| [visage-web](https://github.com/emkay-voice/visage-web) | the face: [ovos-gui-visage](https://github.com/OscillateLabsLLC/ovos-gui-visage)'s web build as Emkay uses it – an upstream commit plus our open pull requests to it, built and released; not a fork |
 
 ### The manual and the design
 
@@ -164,6 +166,8 @@ and [the teachers](https://emkay.ai/teachers/).
 |---|---|
 | [ovos-PHAL-plugin-calendar](https://github.com/emkay-voice/ovos-PHAL-plugin-calendar) | the household's calendars, lists and schedules: one contract on the bus, a manager, and sources as plugins – a house lends it to its devices with peers |
 | [ovos-calendar-plugin-ics](https://github.com/emkay-voice/ovos-calendar-plugin-ics) | calendar addresses (ICS, webcal) – the school's, the sports club's, the bin collection, the holidays |
+| [ovos-calendar-plugin-caldav](https://github.com/emkay-voice/ovos-calendar-plugin-caldav) | CalDAV calendars and task lists straight from the server – Nextcloud, iCloud, Fastmail, Radicale and more – read and write, for a house without Home Assistant |
+| [ovos-calendar-plugin-homeassistant](https://github.com/emkay-voice/ovos-calendar-plugin-homeassistant) | Home Assistant's calendars and to-do lists – and with them Google, Microsoft 365, Todoist, Bring! – read and write, with the login the device already has |
 | [ovos-calendar-plugin-sync](https://github.com/emkay-voice/ovos-calendar-plugin-sync) | your own calendars, schedules and lists on every device of yours, through My Emkay – no server |
 | [ovos-skill-calendar](https://github.com/emkay-voice/ovos-skill-calendar) | the calendar by voice – what are we doing today, put an appointment in, when is it, cancel it |
 | [ovos-skill-lists](https://github.com/emkay-voice/ovos-skill-lists) | the shopping list and any other list by voice – yours on all your devices, or the family's shared one |
@@ -171,9 +175,11 @@ and [the teachers](https://emkay.ai/teachers/).
 
 ### Emkay Dev – make a skill
 
-[Emkay Dev](https://dev.emkay.ai/) is two ways to make an OpenVoiceOS skill and hear Emkay answer it
-at once: **Emkay Blocks**, where you put blocks together like Scratch, and **Emkay Code**, the same
-in VS Code. A skill made in Blocks is real Python, and it opens in Code when you want more.
+[Emkay Dev](https://dev.emkay.ai/) is the way from using Emkay to making it: **Emkay Blocks**, where
+you put blocks together like Scratch, and **Emkay Code**, the same in VS Code – both make an
+OpenVoiceOS skill and let you hear Emkay answer it at once. A skill made in Blocks is real Python, and
+it opens in Code when you want more. And for those who love a shell, **Emkay Terminal** goes all the
+way in: a terminal into the running Emkay.
 Skills others have made are in the [gallery](https://dev.emkay.ai/gallery/).
 
 | Repository | What it is |
@@ -181,6 +187,7 @@ Skills others have made are in the [gallery](https://dev.emkay.ai/gallery/).
 | [dev](https://github.com/emkay-voice/dev) | [dev.emkay.ai](https://dev.emkay.ai/): how to make a skill, step by step, the gallery and the templates |
 | [blocks](https://github.com/emkay-voice/blocks) | Emkay Blocks, [blocks.emkay.ai](https://blocks.emkay.ai/): a skill from blocks – say, ask, show, listen, time and date, music, reading, settings, the house – with a teacher that explains each block, in twelve languages |
 | [code](https://github.com/emkay-voice/code) | Emkay Code: Emkay next to your code in VS Code, also in vscode.dev – new skill, run, test, add a language ([Marketplace](https://marketplace.visualstudio.com/items?itemName=emkay-voice.emkay-code) and [Open VSX](https://open-vsx.org/extension/emkay-voice/emkay-code)) |
+| [terminal](https://github.com/emkay-voice/terminal) | Emkay Terminal, [dev.emkay.ai/terminal](https://dev.emkay.ai/terminal/): a terminal into the Emkay that is running – files, logs, OVOS' own tools, the bus, `pip`, `git` and `xray` – in Emkay, in Emkay Code and on Emkay Home; nothing to install ([the manual's chapter](https://emkay.ai/manual/15-terminal.html), alpha) |
 | [ovos-routing-judge](https://github.com/emkay-voice/ovos-routing-judge) | who took an utterance, and was it the right skill? – the judge behind Emkay Dev's and the store's tests |
 
 Made in Emkay Blocks – each example opens in Blocks, and is a template in Emkay Code too:
@@ -226,7 +233,7 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | Repository | What it is |
 |---|---|
 | [ovos-phal-plugin-browser](https://github.com/emkay-voice/ovos-phal-plugin-browser) | the browser tab as the device: volume, location, power, connectivity, sensors, camera |
-| [ovos-audio-plugin-browser](https://github.com/emkay-voice/ovos-audio-plugin-browser) | audio backend: music, radio and podcasts in the browser's `<audio>` element |
+| [ovos-audio-plugin-browser](https://github.com/emkay-voice/ovos-audio-plugin-browser) | the player for ovos-media: music, radio and podcasts in the browser's `<audio>` element, your own music from a folder too |
 | [ovos-stt-plugin-whisper-browser](https://github.com/emkay-voice/ovos-stt-plugin-whisper-browser) | Whisper speech recognition on the device, in the browser – audio never leaves it |
 | [ovos-stt-plugin-browser](https://github.com/emkay-voice/ovos-stt-plugin-browser) | the browser's own speech recognition (Web Speech API) |
 | [ovos-tts-plugin-browser](https://github.com/emkay-voice/ovos-tts-plugin-browser) | the browser's own voices (Web Speech API, speechSynthesis) – for devices too small for Piper |
@@ -273,6 +280,9 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-skill-network-scanner](https://github.com/emkay-voice/ovos-skill-network-scanner) | who is home, is the internet down (router or provider), is the printer on the network – and said out loud when it happens |
 | [ovos-skill-intercom](https://github.com/emkay-voice/ovos-skill-intercom) | spoken messages to another OVOS device in the house, with a spoken reply |
 | [ovos-skill-hygge](https://github.com/emkay-voice/ovos-skill-hygge) | something cosy on the screen when nothing else is going on – xfishtank's fish, a candle, the advent wreath, snow, northern lights – stepping aside the moment you speak |
+| [ovos-skill-photo-frame](https://github.com/emkay-voice/ovos-skill-photo-frame) | your own pictures on the screen, one at a time, fading gently into the next – when it's quiet, or when you ask |
+| [ovos-skill-day-plan](https://github.com/emkay-voice/ovos-skill-day-plan) | the day's routines on the screen, one step at a time: pictures, "done" for each step, a countdown before a change, breaks and feelings in words |
+| [ovos-skill-recipe-helper](https://github.com/emkay-voice/ovos-skill-recipe-helper) | offline recipes from the Wikibooks cookbooks, read aloud and shown on the screen – the Cooking Teacher cooks from them |
 | [ovos-skill-nato-alphabet](https://github.com/emkay-voice/ovos-skill-nato-alphabet) | spells words with the NATO alphabet – Alpha, Bravo, Charlie… |
 | [ovos-skill-morse-code](https://github.com/emkay-voice/ovos-skill-morse-code) | text to and from Morse code, played as beeps |
 
@@ -294,6 +304,7 @@ and parents in `docs/guide`, also as a PDF.
 | [ovos-skill-religion-teacher](https://github.com/emkay-voice/ovos-skill-religion-teacher) | religions and worldviews side by side – festivals, symbols, buildings, the same story in three religions; describing, never preaching (not reviewed yet) |
 | [ovos-skill-cooking-teacher](https://github.com/emkay-voice/ovos-skill-cooking-teacher) | safe in the kitchen, clean hands, the food groups, measuring – and a recipe from the recipe helper cooked together, step by step; nutrition from the national food table nearest your language (not reviewed yet) |
 | [ovos-skill-science-teacher](https://github.com/emkay-voice/ovos-skill-science-teacher) | physics and chemistry worked out together – Ohm's law with the circuit on the board, weight on other worlds, the periodic table, float or sink, pH, temperature, energy and pressure – and experiments at home with things from the kitchen (not reviewed yet) |
+| [ovos-skill-space-teacher](https://github.com/emkay-voice/ovos-skill-space-teacher) | the sky where you are – what you can see tonight, the Sun, the Moon's phase, the planets, shooting stars and eclipses, worked out on the device (not reviewed yet) |
 | [ovos-skill-health-teacher](https://github.com/emkay-voice/ovos-skill-health-teacher) | hygiene, germs, illness and medicine – a hand washing buddy, coughing into your sleeve, vaccines; never doses or diagnoses, always where to call (not reviewed yet) |
 | [ovos-skill-tooth-teacher](https://github.com/emkay-voice/ovos-skill-tooth-teacher) | a brushing buddy – two minutes with music and a mouth that lights up where to brush – and talks about teeth, bacteria and sugar (not reviewed yet) |
 | [ovos-skill-brain-teacher](https://github.com/emkay-voice/ovos-skill-brain-teacher) | *Me and my brain* – sleep, feelings, all brains are different, and autism and ADHD at a child's level, with parts for parents and adults (not reviewed yet) |
@@ -336,6 +347,8 @@ first, and *stop* saves it.
 | [ovos-adventure-plugin-cloak-of-darkness](https://github.com/emkay-voice/ovos-adventure-plugin-cloak-of-darkness), [-colossal-cave](https://github.com/emkay-voice/ovos-adventure-plugin-colossal-cave) | two classics: *Cloak of Darkness* and *Colossal Cave* |
 | [ovos-skill-pixman](https://github.com/emkay-voice/ovos-skill-pixman) | a maze game, turn by turn: you say *left*, Pixman walks and eats the golden dots, then the ghosts take their steps |
 | [ovos-skill-star-patrol](https://github.com/emkay-voice/ovos-skill-star-patrol) | the 1971 space game by voice: command the starship Emkay against the Krakons – *shields 500*, *torpedo course 3* |
+| [ovos-skill-worm](https://github.com/emkay-voice/ovos-skill-worm) | *The Worm*: steer a hungry worm to the apples – up, down, left, right – and it keeps on crawling |
+| [ovos-skill-light-trails](https://github.com/emkay-voice/ovos-skill-light-trails) | *Light Trails*: a light-bike game – turn left and right in time, against one to three bots |
 | [ovos-skill-drawing](https://github.com/emkay-voice/ovos-skill-drawing) | draw and guess: Emkay draws a line at a time and you guess – *no*, *nope*, *close!* – over 200 drawings; and a drawing teacher that draws one part at a time while you draw along |
 | [ovos-skill-code-breaker](https://github.com/emkay-voice/ovos-skill-code-breaker) | crack Emkay's secret colour code by voice, or let Emkay crack yours |
 | [ovos-skill-ludo](https://github.com/emkay-voice/ovos-skill-ludo) | Ludo on your own board: say your moves, Emkay keeps the board and the rules and can join as a player |
