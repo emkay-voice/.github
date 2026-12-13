@@ -350,6 +350,7 @@ first, and *stop* saves it.
 | [ovos-skill-worm](https://github.com/emkay-voice/ovos-skill-worm) | *The Worm*: steer a hungry worm to the apples – up, down, left, right – and it keeps on crawling |
 | [ovos-skill-light-trails](https://github.com/emkay-voice/ovos-skill-light-trails) | *Light Trails*: a light-bike game – turn left and right in time, against one to three bots |
 | [ovos-skill-drawing](https://github.com/emkay-voice/ovos-skill-drawing) | draw and guess: Emkay draws a line at a time and you guess – *no*, *nope*, *close!* – over 200 drawings; and a drawing teacher that draws one part at a time while you draw along |
+| [ovos-skill-knockknock](https://github.com/emkay-voice/ovos-skill-knockknock) | knock knock and other jokes, told as a game – and teach it your own: it tells them on with who taught it (*"this one's from Sofie!"*); offline |
 | [ovos-skill-code-breaker](https://github.com/emkay-voice/ovos-skill-code-breaker) | crack Emkay's secret colour code by voice, or let Emkay crack yours |
 | [ovos-skill-ludo](https://github.com/emkay-voice/ovos-skill-ludo) | Ludo on your own board: say your moves, Emkay keeps the board and the rules and can join as a player |
 | [ovos-skill-kalaha](https://github.com/emkay-voice/ovos-skill-kalaha) | Kalaha on your own board: Emkay shows where the stones go and plays the other side |
@@ -369,6 +370,7 @@ Providers for the [common reading pipeline](https://github.com/OpenVoiceOS/ovos-
 | [ovos-skill-1001-nights](https://github.com/emkay-voice/ovos-skill-1001-nights) | tales from the Thousand and One Nights – Ali Baba, Aladdin, Sindbad – from Wikisource |
 | [ovos-skill-bechstein-tales](https://github.com/emkay-voice/ovos-skill-bechstein-tales) | Ludwig Bechstein's German fairy tales (German) |
 | [ovos-skill-cosquin-tales](https://github.com/emkay-voice/ovos-skill-cosquin-tales) | Emmanuel Cosquin's Lorraine folk tales (French) |
+| [ovos-skill-molbo](https://github.com/emkay-voice/ovos-skill-molbo) | the Danish Molbo stories about the wise people of Mols, retold from 1862 and told in every Emkay language; a common reading provider; offline |
 | [ovos-skill-365tomorrows-stories](https://github.com/emkay-voice/ovos-skill-365tomorrows-stories) | daily flash sci-fi from 365tomorrows.com |
 | [ovos-skill-voices-of-tomorrow](https://github.com/emkay-voice/ovos-skill-voices-of-tomorrow) | 365tomorrows' *Voices of Tomorrow* audio readings (a media skill) |
 | [ovos-skill-arxiv-papers](https://github.com/emkay-voice/ovos-skill-arxiv-papers) | arXiv paper abstracts |
