@@ -1,0 +1,20 @@
+blank_issues_enabled: true
+contact_links:
+  - name: ❓ A question, or help with Emkay
+    url: https://github.com/orgs/emkay-voice/discussions/categories/emkay-help
+    about: Not sure it's a bug? Ask in Emkay Help – it's usually the quickest way to an answer.
+  - name: 🏠 Help with Emkay Home
+    url: https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help
+    about: Setting up the house, satellites and the home's brands.
+  - name: 🛠 Making a skill
+    url: https://github.com/orgs/emkay-voice/discussions/categories/emkay-dev
+    about: Emkay Blocks, Emkay Code, Emkay Terminal and writing your own skill or plugin.
+  - name: 🍎 The teachers
+    url: https://github.com/orgs/emkay-voice/discussions/categories/teachers
+    about: What a teacher says, what's missing – and reviewing a teacher.
+  - name: 💡 An idea
+    url: https://github.com/orgs/emkay-voice/discussions/categories/ideas
+    about: A skill, a teacher, a game or something Emkay should do – ideas start here.
+  - name: 🌍 Translations
+    url: https://github.com/orgs/emkay-voice/discussions/categories/translations
+    about: Help Emkay speak your language.

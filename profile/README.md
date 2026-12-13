@@ -5,7 +5,7 @@
 <p align="center"><b>A stock <a href="https://openvoiceos.org">OpenVoiceOS</a> voice assistant, running in your browser.</b><br>
 Phone, tablet, TV or a Raspberry Pi in kiosk mode – nothing to install.</p>
 
-<p align="center"><a href="https://app.emkay.ai/"><b>Open Emkay</b></a> · <a href="https://emkay.ai/">emkay.ai</a> · <a href="https://emkay.ai/manual/">Manual</a> · <a href="https://emkay.ai/teachers/">Teachers</a> · <a href="https://emkay.ai/home/">Emkay Home</a> · <a href="https://store.emkay.ai/">Skill store</a> · <a href="https://my.emkay.ai/">My Emkay</a> · <a href="https://dev.emkay.ai/">Emkay Dev</a> · <a href="https://blocks.emkay.ai/">Emkay Blocks</a> · <a href="https://dev.emkay.ai/terminal/">Emkay Terminal</a> · <a href="https://github.com/emkay-voice/emkay">Source</a> · <a href="https://huggingface.co/Emkay-Voice">Models</a></p>
+<p align="center"><a href="https://app.emkay.ai/"><b>Open Emkay</b></a> · <a href="https://emkay.ai/">emkay.ai</a> · <a href="https://emkay.ai/manual/">Manual</a> · <a href="https://emkay.ai/teachers/">Teachers</a> · <a href="https://emkay.ai/home/">Emkay Home</a> · <a href="https://store.emkay.ai/">Skill store</a> · <a href="https://my.emkay.ai/">My Emkay</a> · <a href="https://dev.emkay.ai/">Emkay Dev</a> · <a href="https://blocks.emkay.ai/">Emkay Blocks</a> · <a href="https://dev.emkay.ai/terminal/">Emkay Terminal</a> · <a href="https://github.com/orgs/emkay-voice/discussions">Discussions</a> · <a href="https://github.com/emkay-voice/emkay">Source</a> · <a href="https://huggingface.co/Emkay-Voice">Models</a></p>
 
 ---
 
@@ -396,4 +396,5 @@ Converted models are published on Hugging Face: [Emkay-Voice](https://huggingfac
 
 Emkay stands on the shoulders of [Mycroft AI](https://mycroft.ai) and the
 [OpenVoiceOS](https://openvoiceos.org) community. It is a community project under Apache-2.0 –
-issues, ideas and pull requests are welcome in any of the repositories above.
+issues, ideas and pull requests are welcome in any of the repositories above. Questions, ideas and
+what you made go in [Discussions](https://github.com/orgs/emkay-voice/discussions) – reading needs no account.
