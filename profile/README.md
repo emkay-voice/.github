@@ -3,7 +3,7 @@
 <h1 align="center">Emkay</h1>
 
 <p align="center"><b>A stock <a href="https://openvoiceos.org">OpenVoiceOS</a> voice assistant, running in your browser.</b><br>
-Phone, tablet, TV or a Raspberry Pi in kiosk mode – nothing to install.</p>
+Phone, tablet, PC or TV – nothing to install. Or on a Mycroft Mark II or a Raspberry Pi of its own.</p>
 
 <p align="center"><a href="https://app.emkay.ai/"><b>Open Emkay</b></a> · <a href="https://emkay.ai/">emkay.ai</a> · <a href="https://emkay.ai/manual/">Manual</a> · <a href="https://emkay.ai/teachers/">Teachers</a> · <a href="https://emkay.ai/home/">Emkay Home</a> · <a href="https://store.emkay.ai/">Skill store</a> · <a href="https://my.emkay.ai/">My Emkay</a> · <a href="https://dev.emkay.ai/">Emkay Dev</a> · <a href="https://blocks.emkay.ai/">Emkay Blocks</a> · <a href="https://dev.emkay.ai/terminal/">Emkay Terminal</a> · <a href="https://github.com/orgs/emkay-voice/discussions">Discussions</a> · <a href="https://github.com/emkay-voice/emkay">Source</a> · <a href="https://huggingface.co/Emkay-Voice">Models</a></p>
 
@@ -13,9 +13,13 @@ Phone, tablet, TV or a Raspberry Pi in kiosk mode – nothing to install.</p>
 
 Emkay is OpenVoiceOS – core, skills, the GUI and the OVOS control panel – compiled to WebAssembly
 with [Pyodide](https://pyodide.org) and running inside a web page. Open a link, and the phone, tablet
-or TV in front of you is a voice assistant, with the animated face from the Mycroft Mark II
-Kickstarter ([ovos-gui-visage](https://github.com/OscillateLabsLLC/ovos-gui-visage)) as its screen.
-No app store, no sideloading.
+or TV in front of you is a voice assistant. No app store, no sideloading.
+
+Its screen is [ovos-gui-web](https://github.com/emkay-voice/ovos-gui-web): a GUI-1 client written for
+the web, in a few kilobytes. It draws Emkay's face – round eyes that look up while thinking, blink
+and smile – and the skills' own pages, and what Emkay says comes in a speech bubble from the face,
+so a child can read along. Faces are packs: Emkay's own, visage's from the Mark II Kickstarter, the
+Mark 1 and more.
 
 The browser is the hardware: microphone, speaker, location, sensors and camera each answer OVOS the
 way a device's PHAL plugin does. Everything else is the same OpenVoiceOS an
@@ -48,6 +52,12 @@ music: it sings – autotuned onto the melody, with a band behind it – plays k
 jam band by voice, all made on the device. And it plays games: voice adventures – like
 *Emkay in Space* and the big *Emkay's Quest* – and games of another kind, *Pixman*, *Star
 Patrol* and *Draw and Guess*, with pictures on the screen and the jam band playing along.
+Anything you can ask can also wait: "tell me the weather every weekday at 7", "when the front
+door opens, turn on the hallway light".
+
+Emkay also comes as an image for the device itself – a **Mycroft Mark II** or a **Raspberry Pi** –
+with the same skills, hearing and speaking on the device: write it to a USB stick or an SD card,
+turn it on, and it says hello.
 
 ### Home Assistant
 
@@ -134,7 +144,8 @@ and [the teachers](https://emkay.ai/teachers/).
 | [store](https://github.com/emkay-voice/store) | the Emkay skill store, [store.emkay.ai](https://store.emkay.ai/) – complete, working skills only, tested every night, installed straight into your Emkay |
 | [emkay-voice.github.io](https://github.com/emkay-voice/emkay-voice.github.io) | the project page, [emkay.ai](https://emkay.ai/) |
 | [media](https://github.com/emkay-voice/media) | Emkay's videos and recordings – the promo film, demos and Emkay's songs – and how they are made ([emkay.ai/media](https://emkay.ai/media/)) |
-| [visage-web](https://github.com/emkay-voice/visage-web) | the face: [ovos-gui-visage](https://github.com/OscillateLabsLLC/ovos-gui-visage)'s web build as Emkay uses it – an upstream commit plus our open pull requests to it, built and released; not a fork |
+| [ovos-gui-web](https://github.com/emkay-voice/ovos-gui-web) | the screen: a web-native GUI-1 client – the face, speech bubbles, the skills' pages, the media player – with faces as packs; Emkay's only screen, and it works on any OpenVoiceOS ([demo](https://emkay.ai/ovos-gui-web/), alpha) |
+| [visage-web](https://github.com/emkay-voice/visage-web) | [ovos-gui-visage](https://github.com/OscillateLabsLLC/ovos-gui-visage)'s web build – an upstream commit plus our open pull requests, built and released; Emkay's screen until December 2026, when ovos-gui-web took over |
 
 ### The manual and the design
 
@@ -269,6 +280,7 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-skill-wikidata](https://github.com/emkay-voice/ovos-skill-wikidata) | short, current facts from Wikidata – who leads a country, capitals, population, birthdays, where places are; no keys |
 | [ovos-skill-wiki-offline](https://github.com/emkay-voice/ovos-skill-wiki-offline) | fully offline general knowledge: Wikipedia's ~10,000 vital articles |
 | [ovos-skill-fallback-learn](https://github.com/emkay-voice/ovos-skill-fallback-learn) | teach the assistant answers: it asks about what it couldn't answer and remembers what you tell it – on all your devices |
+| [ovos-skill-when](https://github.com/emkay-voice/ovos-skill-when) | say it now, have it done when you want: anything you can ask, at 7, every weekday or when something happens – "when the front door opens, turn on the light" – and hear what's planned (alpha) |
 | [ovos-skill-geography](https://github.com/emkay-voice/ovos-skill-geography) | capitals, continents, borders, area, currency and languages of the 194 UN member states – fully offline, with the country on a map |
 | [ovos-skill-geometry](https://github.com/emkay-voice/ovos-skill-geometry) | shapes and terms, formulas and Pythagoras, recited and worked out – with the figure on the screen |
 | [ovos-skill-calculator](https://github.com/emkay-voice/ovos-skill-calculator) | a calculator: arithmetic, percentages, squares and roots – fully offline |
@@ -391,6 +403,7 @@ Converted models are published on Hugging Face: [Emkay-Voice](https://huggingfac
 
 | Repository | What it is |
 |---|---|
+| [emkay-bootable](https://github.com/emkay-voice/emkay-bootable) | Emkay on the device itself: an image for a Mycroft Mark II (its microphones, speaker, screen, buttons and light ring) and one for a Raspberry Pi 4 or 5 – everything in the image, Wi-Fi set up from a phone by QR code (early alpha, [the manual's chapter](https://emkay.ai/manual/17-on-a-device.html)) |
 | [emkay-kiosk](https://github.com/emkay-voice/emkay-kiosk) | guides and scripts to give Emkay a fixed screen of its own – iPhone/iPad, Android, Windows, Linux and Raspberry Pi in kiosk mode |
 | [emkay-capsule](https://github.com/emkay-voice/emkay-capsule) | a 3D-printable shell that stands a phone upright as an Emkay speaker, inspired by the 2018 Mark II Kickstarter concept (concept stage) |
 
