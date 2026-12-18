@@ -127,7 +127,7 @@ grade 10, with guides for parents and school teachers to check it by. Or ask it 
 ("how do I work out 47 times 23?"). Every teacher has a safety layer for when someone tells something
 serious, and a calm mode for anyone who needs it. Learners and their progress stay on the device. All
 the teachers are in the [store](https://store.emkay.ai/) or will be very soon, and **none of them has
-been reviewed by people who know the field yet** – read [Learning with Emkay](https://emkay.ai/manual/11-learning.html)
+been reviewed by people who know the field yet** – read [Learning with Emkay](https://emkay.ai/manual/12-learning.html)
 and [the teachers](https://emkay.ai/teachers/).
 
 ## Repositories
@@ -198,7 +198,7 @@ Skills others have made are in the [gallery](https://dev.emkay.ai/gallery/).
 | [dev](https://github.com/emkay-voice/dev) | [dev.emkay.ai](https://dev.emkay.ai/): how to make a skill, step by step, the gallery and the templates |
 | [blocks](https://github.com/emkay-voice/blocks) | Emkay Blocks, [blocks.emkay.ai](https://blocks.emkay.ai/): a skill from blocks – say, ask, show, listen, time and date, music, reading, settings, the house – with a teacher that explains each block, in twelve languages |
 | [code](https://github.com/emkay-voice/code) | Emkay Code: Emkay next to your code in VS Code, also in vscode.dev – new skill, run, test, add a language ([Marketplace](https://marketplace.visualstudio.com/items?itemName=emkay-voice.emkay-code) and [Open VSX](https://open-vsx.org/extension/emkay-voice/emkay-code)) |
-| [terminal](https://github.com/emkay-voice/terminal) | Emkay Terminal, [dev.emkay.ai/terminal](https://dev.emkay.ai/terminal/): a terminal into the Emkay that is running – files, logs, OVOS' own tools, the bus, `pip`, `git` and `xray` – in Emkay, in Emkay Code and on Emkay Home; nothing to install ([the manual's chapter](https://emkay.ai/manual/15-terminal.html), alpha) |
+| [terminal](https://github.com/emkay-voice/terminal) | Emkay Terminal, [dev.emkay.ai/terminal](https://dev.emkay.ai/terminal/): a terminal into the Emkay that is running – files, logs, OVOS' own tools, the bus, `pip`, `git` and `xray` – in Emkay, in Emkay Code and on Emkay Home; nothing to install ([the manual's chapter](https://emkay.ai/manual/16-terminal.html), alpha) |
 | [ovos-routing-judge](https://github.com/emkay-voice/ovos-routing-judge) | who took an utterance, and was it the right skill? – the judge behind Emkay Dev's and the store's tests |
 
 Made in Emkay Blocks – each example opens in Blocks, and is a template in Emkay Code too:
@@ -302,7 +302,7 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 
 Patient teachers by voice, all built the same way on one shared library: I show you, we do one
 together, you practise – with homework help and answers to questions in the pipeline. All in the store
-or coming very soon, none reviewed by people who know the field yet ([the manual's chapter](https://emkay.ai/manual/11-learning.html)). Most have a guide for teachers
+or coming very soon, none reviewed by people who know the field yet ([the manual's chapter](https://emkay.ai/manual/12-learning.html)). Most have a guide for teachers
 and parents in `docs/guide`, also as a PDF.
 
 | Repository | What it is |
@@ -403,7 +403,7 @@ Converted models are published on Hugging Face: [Emkay-Voice](https://huggingfac
 
 | Repository | What it is |
 |---|---|
-| [emkay-bootable](https://github.com/emkay-voice/emkay-bootable) | Emkay on the device itself: an image for a Mycroft Mark II (its microphones, speaker, screen, buttons and light ring) and one for a Raspberry Pi 4 or 5 – everything in the image, Wi-Fi set up from a phone by QR code (early alpha, [the manual's chapter](https://emkay.ai/manual/17-on-a-device.html)) |
+| [emkay-bootable](https://github.com/emkay-voice/emkay-bootable) | Emkay on the device itself: an image for a Mycroft Mark II (its microphones, speaker, screen, buttons and light ring) and one for a Raspberry Pi 4 or 5 – everything in the image, Wi-Fi set up from a phone by QR code (early alpha, [the manual's chapter](https://emkay.ai/manual/18-on-a-device.html)) |
 | [emkay-kiosk](https://github.com/emkay-voice/emkay-kiosk) | guides and scripts to give Emkay a fixed screen of its own – iPhone/iPad, Android, Windows, Linux and Raspberry Pi in kiosk mode |
 | [emkay-capsule](https://github.com/emkay-voice/emkay-capsule) | a 3D-printable shell that stands a phone upright as an Emkay speaker, inspired by the 2018 Mark II Kickstarter concept (concept stage) |
 
