@@ -1,0 +1,25 @@
+# Keep the organisation profile's list of repositories complete (tools/profile_repos.py):
+# a new emkay-voice repo is added to its group with its GitHub description, an archived
+# one is taken out. Every night, and when run by hand. The texts written by hand stay.
+name: profile
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  repos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Every repo in the list
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 tools/profile_repos.py --write | tee -a "$GITHUB_STEP_SUMMARY"
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qam "Profile: every repo in the list"
+          git push -q

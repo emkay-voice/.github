@@ -145,6 +145,7 @@ and [the teachers](https://emkay.ai/teachers/).
 | [emkay-voice.github.io](https://github.com/emkay-voice/emkay-voice.github.io) | the project page, [emkay.ai](https://emkay.ai/) |
 | [media](https://github.com/emkay-voice/media) | Emkay's videos and recordings – the promo film, demos and Emkay's songs – and how they are made ([emkay.ai/media](https://emkay.ai/media/)) |
 | [ovos-gui-web](https://github.com/emkay-voice/ovos-gui-web) | the screen: a web-native GUI-1 client – the face, speech bubbles, the skills' pages, the media player – with faces as packs; Emkay's only screen, and it works on any OpenVoiceOS ([demo](https://emkay.ai/ovos-gui-web/), alpha) |
+| [ovos-gui-tui](https://github.com/emkay-voice/ovos-gui-tui) | the screen in a terminal: a GUI-1 client with the face in half blocks – Emkay's and the Mark 1's – and its speech bubbles, kept simple as a reference for GUI-1; works on any OpenVoiceOS |
 | [visage-web](https://github.com/emkay-voice/visage-web) | [ovos-gui-visage](https://github.com/OscillateLabsLLC/ovos-gui-visage)'s web build – an upstream commit plus our open pull requests, built and released; Emkay's screen until December 2026, when ovos-gui-web took over |
 
 ### The manual and the design
@@ -152,6 +153,7 @@ and [the teachers](https://emkay.ai/teachers/).
 | Repository | What it is |
 |---|---|
 | [manual](https://github.com/emkay-voice/manual) | the Emkay family – a manual: the idea, how the parts fit together, and every skill and plugin ([emkay.ai/manual](https://emkay.ai/manual/)) |
+| [technical-manual](https://github.com/emkay-voice/technical-manual) | the technical manual – complete rather than easy: every component, every bus message (who sends it, who hears it, its data), every setting, made from the code every night, with a Health page that turns what doesn't agree into issues ([emkay.ai/technical-manual](https://emkay.ai/technical-manual/)) |
 | [design](https://github.com/emkay-voice/design) | how emkay-voice does things: the design guide for its skills and plugins – icons, README, skill.json, pyproject, repos – with the icon tool and a daily audit |
 
 ### The home – every brand in one home
