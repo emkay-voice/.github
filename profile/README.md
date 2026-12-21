@@ -148,6 +148,8 @@ and [the teachers](https://emkay.ai/teachers/).
 | [ovos-gui-tui](https://github.com/emkay-voice/ovos-gui-tui) | the screen in a terminal: a GUI-1 client with the face in half blocks – Emkay's and the Mark 1's – and its speech bubbles, kept simple as a reference for GUI-1; works on any OpenVoiceOS |
 | [visage-web](https://github.com/emkay-voice/visage-web) | [ovos-gui-visage](https://github.com/OscillateLabsLLC/ovos-gui-visage)'s web build – an upstream commit plus our open pull requests, built and released; Emkay's screen until December 2026, when ovos-gui-web took over |
 | [atlas](https://github.com/emkay-voice/atlas) | OVOS Atlas – a map of the whole OpenVoiceOS ecosystem, made from the code every night: every repo's bus messages, settings and how they fit together. emkay.ai/atlas |
+| [emkay-reference](https://github.com/emkay-voice/emkay-reference) | off-the-shelf hardware for Emkay and Emkay Home – what to buy, how to put it together, and how a maker can make it their own |
+| [klondike](https://github.com/emkay-voice/klondike) | a global, automatically-discovered directory of OVOS skills, plugins, addons and tools across all of GitHub - cross-referenced against PyPI, GitHub releases, the official OVOS Skill Store, and OVOS Localize |
 
 ### The manual and the design
 
