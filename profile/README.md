@@ -163,6 +163,7 @@ and [the teachers](https://emkay.ai/teachers/).
 |---|---|
 | [ovos-PHAL-plugin-home](https://github.com/emkay-voice/ovos-PHAL-plugin-home) | the home: one contract on the bus for rooms, devices, scenes and events, whatever brands it is made of ([SPEC.md](https://github.com/emkay-voice/ovos-PHAL-plugin-home/blob/main/SPEC.md)), with the control panel's page *Home* |
 | [ovos-skill-home](https://github.com/emkay-voice/ovos-skill-home) | the home by voice: lights, heat, blinds, scenes, "is the door open", and what happens in the house |
+| [ovos-skill-home-panel](https://github.com/emkay-voice/ovos-skill-home-panel) | the home's buttons on the screen: the room you are in first, then *Right now*, the scenes, the other rooms and the whole house – swiped, tapped to turn things on and off; can be a screensaver |
 | [ovos-home-plugin-homeassistant](https://github.com/emkay-voice/ovos-home-plugin-homeassistant) | Home Assistant as a brand: what it exposes to voice assistants, its areas and aliases – with the login the device already has |
 | [ovos-home-plugin-dirigera](https://github.com/emkay-voice/ovos-home-plugin-dirigera) | IKEA DIRIGERA: lights, outlets, blinds, air purifiers, sensors, remotes, rooms and scenes – paired with the hub's button |
 | [ovos-home-plugin-hue](https://github.com/emkay-voice/ovos-home-plugin-hue) | Philips Hue: lights with colour, rooms, scenes, sensors and switches, over the bridge's own local API |
@@ -203,6 +204,8 @@ Skills others have made are in the [gallery](https://dev.emkay.ai/gallery/).
 | [code](https://github.com/emkay-voice/code) | Emkay Code: Emkay next to your code in VS Code, also in vscode.dev – new skill, run, test, add a language ([Marketplace](https://marketplace.visualstudio.com/items?itemName=emkay-voice.emkay-code) and [Open VSX](https://open-vsx.org/extension/emkay-voice/emkay-code)) |
 | [terminal](https://github.com/emkay-voice/terminal) | Emkay Terminal, [dev.emkay.ai/terminal](https://dev.emkay.ai/terminal/): a terminal into the Emkay that is running – files, logs, OVOS' own tools, the bus, `pip`, `git` and `xray` – in Emkay, in Emkay Code and on Emkay Home; nothing to install ([the manual's chapter](https://emkay.ai/manual/16-terminal.html), alpha) |
 | [ovos-routing-judge](https://github.com/emkay-voice/ovos-routing-judge) | who took an utterance, and was it the right skill? – the judge behind Emkay Dev's and the store's tests |
+| [ovos-bus-names](https://github.com/emkay-voice/ovos-bus-names) | hear a bus message under both its names – the Mycroft-era one and the new `ovos.*` one – and run once, on every release channel (Python and JavaScript, alpha) |
+| [ovos-prospector](https://github.com/emkay-voice/ovos-prospector) | OpenVoiceOS' whole ecosystem as answers – [OVOS Atlas](https://emkay.ai/atlas/) and [Klondike](https://emkay.ai/klondike/) – as an MCP server, for skills and your own code (alpha) |
 
 Made in Emkay Blocks – each example opens in Blocks, and is a template in Emkay Code too:
 
@@ -268,6 +271,7 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-PHAL-plugin-media-lender](https://github.com/emkay-voice/ovos-PHAL-plugin-media-lender) | a search of this device's media – NAS, radio, YouTube, SoundCloud – for other devices to play, lent with peers |
 | [ovos-media-provider-peer](https://github.com/emkay-voice/ovos-media-provider-peer) | the house's media as this device's own OCP results, borrowed with peers and played here |
 | [ovos-network-log](https://github.com/emkay-voice/ovos-network-log) | a network log for any OpenVoiceOS: every request – when, where, who asked, never what |
+| [ovos-xray](https://github.com/emkay-voice/ovos-xray) | the x-ray for any OpenVoiceOS: how a sentence was understood, step by step – what it heard, which pipeline stages tried it and how sure each was, who answered, what left the device |
 | [ovos-PHAL-plugin-network-scanner](https://github.com/emkay-voice/ovos-PHAL-plugin-network-scanner) | what is on the network, who is home and whether the internet works – mDNS and the neighbour table, the devices you choose followed by MAC, `ovos.presence.*` and `ovos.internet.*` on the bus; no root, nothing sent out |
 | [ovos-PHAL-plugin-netpolicy](https://github.com/emkay-voice/ovos-PHAL-plugin-netpolicy) | per-service network policy – direct or blocked per service, and local only (first alpha) |
 
@@ -283,6 +287,7 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-skill-wikidata](https://github.com/emkay-voice/ovos-skill-wikidata) | short, current facts from Wikidata – who leads a country, capitals, population, birthdays, where places are; no keys |
 | [ovos-skill-wiki-offline](https://github.com/emkay-voice/ovos-skill-wiki-offline) | fully offline general knowledge: Wikipedia's ~10,000 vital articles |
 | [ovos-skill-fallback-learn](https://github.com/emkay-voice/ovos-skill-fallback-learn) | teach the assistant answers: it asks about what it couldn't answer and remembers what you tell it – on all your devices |
+| [ovos-skill-prospector](https://github.com/emkay-voice/ovos-skill-prospector) | OpenVoiceOS' whole ecosystem by voice: which skill would take a sentence, which OVOS channel you're on, how a skill is doing, what's new (alpha) |
 | [ovos-skill-when](https://github.com/emkay-voice/ovos-skill-when) | say it now, have it done when you want: anything you can ask, at 7, every weekday or when something happens – "when the front door opens, turn on the light" – and hear what's planned (alpha) |
 | [ovos-skill-geography](https://github.com/emkay-voice/ovos-skill-geography) | capitals, continents, borders, area, currency and languages of the 194 UN member states – fully offline, with the country on a map |
 | [ovos-skill-geometry](https://github.com/emkay-voice/ovos-skill-geometry) | shapes and terms, formulas and Pythagoras, recited and worked out – with the figure on the screen |
