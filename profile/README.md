@@ -150,6 +150,8 @@ and [the teachers](https://emkay.ai/teachers/).
 | [atlas](https://github.com/emkay-voice/atlas) | OVOS Atlas – a map of the whole OpenVoiceOS ecosystem, made from the code every night: every repo's bus messages, settings and how they fit together. emkay.ai/atlas |
 | [emkay-reference](https://github.com/emkay-voice/emkay-reference) | off-the-shelf hardware for Emkay and Emkay Home – what to buy, how to put it together, and how a maker can make it their own |
 | [klondike](https://github.com/emkay-voice/klondike) | a global, automatically-discovered directory of OVOS skills, plugins, addons and tools across all of GitHub - cross-referenced against PyPI, GitHub releases, the official OVOS Skill Store, and OVOS Localize |
+| [bricks-data](https://github.com/emkay-voice/bricks-data) | weekly LEGO® set and part data from Rebrickable, split into small files Emkay and any OpenVoiceOS can fetch when asked |
+| [emkay-brick](https://github.com/emkay-voice/emkay-brick) | an Emkay you build from LEGO® bricks: LDraw model, part numbers and step-by-step building instructions |
 
 ### The manual and the design
 
@@ -276,6 +278,8 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-xray](https://github.com/emkay-voice/ovos-xray) | the x-ray for any OpenVoiceOS: how a sentence was understood, step by step – what it heard, which pipeline stages tried it and how sure each was, who answered, what left the device |
 | [ovos-PHAL-plugin-network-scanner](https://github.com/emkay-voice/ovos-PHAL-plugin-network-scanner) | what is on the network, who is home and whether the internet works – mDNS and the neighbour table, the devices you choose followed by MAC, `ovos.presence.*` and `ovos.internet.*` on the bus; no root, nothing sent out |
 | [ovos-PHAL-plugin-netpolicy](https://github.com/emkay-voice/ovos-PHAL-plugin-netpolicy) | per-service network policy – direct or blocked per service, and local only (first alpha) |
+| [ovos-build-buddy-plugin-ikea](https://github.com/emkay-voice/ovos-build-buddy-plugin-ikea) | IKEA assembly instructions for ovos-skill-build-buddy. Made for Emkay, works on any OpenVoiceOS |
+| [ovos-build-buddy-plugin-lego](https://github.com/emkay-voice/ovos-build-buddy-plugin-lego) | LEGO® building instructions for ovos-skill-build-buddy. Made for Emkay, works on any OpenVoiceOS |
 
 ### OVOS skills
 
@@ -307,6 +311,8 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-skill-recipe-helper](https://github.com/emkay-voice/ovos-skill-recipe-helper) | offline recipes from the Wikibooks cookbooks, read aloud and shown on the screen – the Cooking Teacher cooks from them |
 | [ovos-skill-nato-alphabet](https://github.com/emkay-voice/ovos-skill-nato-alphabet) | spells words with the NATO alphabet – Alpha, Bravo, Charlie… |
 | [ovos-skill-morse-code](https://github.com/emkay-voice/ovos-skill-morse-code) | text to and from Morse code, played as beeps |
+| [ovos-skill-bricks](https://github.com/emkay-voice/ovos-skill-bricks) | bricks – find LEGO® bricks and sets by voice: what a part is, which sets have it and where to get it. Made for Emkay, works on any OpenVoiceOS |
+| [ovos-skill-build-buddy](https://github.com/emkay-voice/ovos-skill-build-buddy) | a build buddy that turns the pages of picture instructions (LEGO®, IKEA …) by voice – sources come as plugins. Made for Emkay, works on any OpenVoiceOS |
 
 ### Teachers
 
