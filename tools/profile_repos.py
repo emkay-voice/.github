@@ -33,6 +33,7 @@ RULES = [
     ("Learn and practice", lambda n: n.endswith("-practice") or n.endswith("-coach")),
     ("Games and adventures", lambda n: n.startswith("ovos-adventure-plugin-")),
     ("Stories and reading", lambda n: n.endswith("-tales") or n.endswith("-stories")),
+    ("Hardware", lambda n: n in ("emkay-bootable", "emkay-kiosk", "emkay-reference", "emkay-brick", "emkay-capsule")),
     ("Models and training", lambda n: n.endswith("-models") or "wakeword" in n),
     ("The app", lambda n: n.startswith("ovos-gui-")),
     ("OVOS skills", lambda n: n.startswith("ovos-skill-")),
@@ -49,8 +50,10 @@ def gh_repos():
 
 
 def text(description):
-    """The repo's GitHub description as a row's text: no full stop, a lower-case start unless a name."""
+    """The repo's GitHub description as a row's text: no full stop, no "Made for Emkay …", a lower-case
+    start unless a name."""
     t = " ".join((description or "").split()).rstrip(".")
+    t = re.sub(r"[.\s]*Made for Emkay, works on any (OpenVoiceOS|OVOS)$", "", t)
     if t and t[0].isupper() and not (len(t) > 1 and (t[1].isupper() or t[1] in "'’")) \
             and not re.match(r"(Emkay|OpenVoiceOS|OVOS|Home Assistant|Mycroft|My Emkay|IKEA|Philips)\b", t):
         t = t[0].lower() + t[1:]

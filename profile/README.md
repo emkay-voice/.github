@@ -43,7 +43,7 @@ other hardware.
 - **On-device speech** – Whisper speech recognition and Piper voices in the browser (WebAssembly/WebGPU).
 - **Ask it** – "what went out today?" answers from the log, by voice.
 
-**Status: early alpha.** Twelve languages. On-device speech recognition and voices, Emkay's own
+**Status: early alpha.** Thirteen languages. On-device speech recognition and voices, Emkay's own
 wake word "Hey Emkay", skills from the control panel and the store. Emkay can think in three
 places – ⚙ → *Where should Emkay think?*: on the device, in the house with **Emkay Home**
 (HiveMind), or with **Home Assistant** (an Assist satellite). Short, current facts come from
@@ -57,7 +57,8 @@ door opens, turn on the hallway light".
 
 Emkay also comes as an image for the device itself – a **Mycroft Mark II** or a **Raspberry Pi** –
 with the same skills, hearing and speaking on the device: write it to a USB stick or an SD card,
-turn it on, and it says hello.
+turn it on, and it says hello. A small one, like the Mark II, lets an Emkay Home or a Home Assistant
+think for it. Want to build one? [emkay.ai/makers](https://emkay.ai/makers/) has the parts.
 
 ### Home Assistant
 
@@ -118,7 +119,7 @@ HiveMind satellite.
 ### Emkay teaches
 
 Not just games with a school theme: patient teachers by voice for **maths, reading, languages, AI,
-code, copyright, religion, cooking, science, health and teeth** – and calm talks about the brain,
+code, copyright, religion, cooking, science, space, health and teeth** – and calm talks about the brain,
 children's rights and the body. They are also what Emkay knows: ask what a fraction is, and you don't
 get a line from a lexicon – the teacher explains it at your level and shows it on the board. Emkay
 shows how, does one together with you, lets you practise, explains the mistake and brings the topic
@@ -147,11 +148,6 @@ and [the teachers](https://emkay.ai/teachers/).
 | [ovos-gui-web](https://github.com/emkay-voice/ovos-gui-web) | the screen: a web-native GUI-1 client – the face, speech bubbles, the skills' pages, the media player – with faces as packs; Emkay's only screen, and it works on any OpenVoiceOS ([demo](https://emkay.ai/ovos-gui-web/), alpha) |
 | [ovos-gui-tui](https://github.com/emkay-voice/ovos-gui-tui) | the screen in a terminal: a GUI-1 client with the face in half blocks – Emkay's and the Mark 1's – and its speech bubbles, kept simple as a reference for GUI-1; works on any OpenVoiceOS |
 | [visage-web](https://github.com/emkay-voice/visage-web) | [ovos-gui-visage](https://github.com/OscillateLabsLLC/ovos-gui-visage)'s web build – an upstream commit plus our open pull requests, built and released; Emkay's screen until December 2026, when ovos-gui-web took over |
-| [atlas](https://github.com/emkay-voice/atlas) | OVOS Atlas – a map of the whole OpenVoiceOS ecosystem, made from the code every night: every repo's bus messages, settings and how they fit together. emkay.ai/atlas |
-| [emkay-reference](https://github.com/emkay-voice/emkay-reference) | off-the-shelf hardware for Emkay and Emkay Home – what to buy, how to put it together, and how a maker can make it their own |
-| [klondike](https://github.com/emkay-voice/klondike) | a global, automatically-discovered directory of OVOS skills, plugins, addons and tools across all of GitHub - cross-referenced against PyPI, GitHub releases, the official OVOS Skill Store, and OVOS Localize |
-| [bricks-data](https://github.com/emkay-voice/bricks-data) | weekly LEGO® set and part data from Rebrickable, split into small files Emkay and any OpenVoiceOS can fetch when asked |
-| [emkay-brick](https://github.com/emkay-voice/emkay-brick) | an Emkay you build from LEGO® bricks: LDraw model, part numbers and step-by-step building instructions |
 
 ### The manual and the design
 
@@ -210,6 +206,8 @@ Skills others have made are in the [gallery](https://dev.emkay.ai/gallery/).
 | [ovos-routing-judge](https://github.com/emkay-voice/ovos-routing-judge) | who took an utterance, and was it the right skill? – the judge behind Emkay Dev's and the store's tests |
 | [ovos-bus-names](https://github.com/emkay-voice/ovos-bus-names) | hear a bus message under both its names – the Mycroft-era one and the new `ovos.*` one – and run once, on every release channel (Python and JavaScript, alpha) |
 | [ovos-prospector](https://github.com/emkay-voice/ovos-prospector) | OpenVoiceOS' whole ecosystem as answers – [OVOS Atlas](https://emkay.ai/atlas/) and [Klondike](https://emkay.ai/klondike/) – as an MCP server, for skills and your own code (alpha) |
+| [atlas](https://github.com/emkay-voice/atlas) | OVOS Atlas, [emkay.ai/atlas](https://emkay.ai/atlas/): a map of the whole OpenVoiceOS ecosystem, made from the code every night – every repo's bus messages and settings, and how they fit together |
+| [klondike](https://github.com/emkay-voice/klondike) | OVOS Klondike Mercantile, [emkay.ai/klondike](https://emkay.ai/klondike/): every OVOS skill, plugin and tool found on GitHub, checked against PyPI, releases and OVOS Localize |
 
 Made in Emkay Blocks – each example opens in Blocks, and is a template in Emkay Code too:
 
@@ -259,6 +257,8 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-stt-plugin-browser](https://github.com/emkay-voice/ovos-stt-plugin-browser) | the browser's own speech recognition (Web Speech API) |
 | [ovos-tts-plugin-browser](https://github.com/emkay-voice/ovos-tts-plugin-browser) | the browser's own voices (Web Speech API, speechSynthesis) – for devices too small for Piper |
 | [ovos-tts-plugin-piper-browser](https://github.com/emkay-voice/ovos-tts-plugin-piper-browser) | Piper voices made on the device, in the browser |
+| [ovos-stt-plugin-wyoming](https://github.com/emkay-voice/ovos-stt-plugin-wyoming) | speech recognition from any Wyoming server, such as Home Assistant's Whisper (alpha) |
+| [ovos-tts-plugin-wyoming](https://github.com/emkay-voice/ovos-tts-plugin-wyoming) | a voice from any Wyoming server, such as Home Assistant's Piper (alpha) |
 | [ovos-assist-pipeline-plugin](https://github.com/emkay-voice/ovos-assist-pipeline-plugin) | intent pipeline: what Home Assistant's Assist recognizes (lights, heating, rooms) goes to Home Assistant |
 | [ovos-phal-plugin-ha-link](https://github.com/emkay-voice/ovos-phal-plugin-ha-link) | links an OpenVoiceOS device to Home Assistant from the device's side – its bus and control panel, no open ports, works behind NAT |
 | [ha-ovos-integration](https://github.com/emkay-voice/ha-ovos-integration) | the Home Assistant side: one integration for any OpenVoiceOS – each device with its control-panel settings, network log and Assist satellite; installed with HACS |
@@ -274,12 +274,13 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-media-output-plugin-cast](https://github.com/emkay-voice/ovos-media-output-plugin-cast), [-snapcast](https://github.com/emkay-voice/ovos-media-output-plugin-snapcast), [-ha](https://github.com/emkay-voice/ovos-media-output-plugin-ha) | the speaker brands for it: Chromecast and DLNA, Snapcast groups, Home Assistant's media players |
 | [ovos-PHAL-plugin-media-lender](https://github.com/emkay-voice/ovos-PHAL-plugin-media-lender) | a search of this device's media – NAS, radio, YouTube, SoundCloud – for other devices to play, lent with peers |
 | [ovos-media-provider-peer](https://github.com/emkay-voice/ovos-media-provider-peer) | the house's media as this device's own OCP results, borrowed with peers and played here |
+| [ovos-media-provider-my-radio](https://github.com/emkay-voice/ovos-media-provider-my-radio) | "play the radio" with no station named plays yours – the last one played, or the one you choose |
 | [ovos-network-log](https://github.com/emkay-voice/ovos-network-log) | a network log for any OpenVoiceOS: every request – when, where, who asked, never what |
 | [ovos-xray](https://github.com/emkay-voice/ovos-xray) | the x-ray for any OpenVoiceOS: how a sentence was understood, step by step – what it heard, which pipeline stages tried it and how sure each was, who answered, what left the device |
 | [ovos-PHAL-plugin-network-scanner](https://github.com/emkay-voice/ovos-PHAL-plugin-network-scanner) | what is on the network, who is home and whether the internet works – mDNS and the neighbour table, the devices you choose followed by MAC, `ovos.presence.*` and `ovos.internet.*` on the bus; no root, nothing sent out |
 | [ovos-PHAL-plugin-netpolicy](https://github.com/emkay-voice/ovos-PHAL-plugin-netpolicy) | per-service network policy – direct or blocked per service, and local only (first alpha) |
-| [ovos-build-buddy-plugin-ikea](https://github.com/emkay-voice/ovos-build-buddy-plugin-ikea) | IKEA assembly instructions for ovos-skill-build-buddy. Made for Emkay, works on any OpenVoiceOS |
-| [ovos-build-buddy-plugin-lego](https://github.com/emkay-voice/ovos-build-buddy-plugin-lego) | LEGO® building instructions for ovos-skill-build-buddy. Made for Emkay, works on any OpenVoiceOS |
+| [ovos-build-buddy-plugin-lego](https://github.com/emkay-voice/ovos-build-buddy-plugin-lego), [-ikea](https://github.com/emkay-voice/ovos-build-buddy-plugin-ikea) | building instructions for ovos-skill-build-buddy, from the makers' own sites (alpha) |
+| [bricks-data](https://github.com/emkay-voice/bricks-data) | LEGO® set and part data from Rebrickable, rebuilt every week as small files a device fetches one at a time |
 
 ### OVOS skills
 
@@ -309,10 +310,10 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-skill-photo-frame](https://github.com/emkay-voice/ovos-skill-photo-frame) | your own pictures on the screen, one at a time, fading gently into the next – when it's quiet, or when you ask |
 | [ovos-skill-day-plan](https://github.com/emkay-voice/ovos-skill-day-plan) | the day's routines on the screen, one step at a time: pictures, "done" for each step, a countdown before a change, breaks and feelings in words |
 | [ovos-skill-recipe-helper](https://github.com/emkay-voice/ovos-skill-recipe-helper) | offline recipes from the Wikibooks cookbooks, read aloud and shown on the screen – the Cooking Teacher cooks from them |
+| [ovos-skill-bricks](https://github.com/emkay-voice/ovos-skill-bricks) | find LEGO® bricks by voice: what a part is, which sets have it, the number to order it by, a brick list – and "what can I build?" from the sets you have (alpha) |
+| [ovos-skill-build-buddy](https://github.com/emkay-voice/ovos-skill-build-buddy) | turns the pages of picture instructions by voice while your hands are busy, and remembers where you got to – LEGO® and IKEA are plugins (alpha) |
 | [ovos-skill-nato-alphabet](https://github.com/emkay-voice/ovos-skill-nato-alphabet) | spells words with the NATO alphabet – Alpha, Bravo, Charlie… |
 | [ovos-skill-morse-code](https://github.com/emkay-voice/ovos-skill-morse-code) | text to and from Morse code, played as beeps |
-| [ovos-skill-bricks](https://github.com/emkay-voice/ovos-skill-bricks) | bricks – find LEGO® bricks and sets by voice: what a part is, which sets have it and where to get it. Made for Emkay, works on any OpenVoiceOS |
-| [ovos-skill-build-buddy](https://github.com/emkay-voice/ovos-skill-build-buddy) | a build buddy that turns the pages of picture instructions (LEGO®, IKEA …) by voice – sources come as plugins. Made for Emkay, works on any OpenVoiceOS |
 
 ### Teachers
 
@@ -420,8 +421,10 @@ Converted models are published on Hugging Face: [Emkay-Voice](https://huggingfac
 | Repository | What it is |
 |---|---|
 | [emkay-bootable](https://github.com/emkay-voice/emkay-bootable) | Emkay on the device itself: an image for a Mycroft Mark II (its microphones, speaker, screen, buttons and light ring) and one for a Raspberry Pi 4 or 5 – everything in the image, Wi-Fi set up from a phone by QR code (early alpha, [the manual's chapter](https://emkay.ai/manual/18-on-a-device.html)) |
+| [emkay-reference](https://github.com/emkay-voice/emkay-reference) | off-the-shelf hardware for Emkay and Emkay Home – what to buy, how to put it together, and how a maker can make it their own ([emkay.ai/makers](https://emkay.ai/makers/), concept) |
 | [emkay-kiosk](https://github.com/emkay-voice/emkay-kiosk) | guides and scripts to give Emkay a fixed screen of its own – iPhone/iPad, Android, Windows, Linux and Raspberry Pi in kiosk mode |
 | [emkay-capsule](https://github.com/emkay-voice/emkay-capsule) | a 3D-printable shell that stands a phone upright as an Emkay speaker, inspired by the 2018 Mark II Kickstarter concept (concept stage) |
+| [emkay-brick](https://github.com/emkay-voice/emkay-brick) | an Emkay you build from LEGO® bricks: the model, part numbers and step-by-step instructions, for a Raspberry Pi with a 5″ screen or an old phone (concept, not built with real bricks yet) |
 
 ## Thanks
 
