@@ -148,6 +148,7 @@ and [the teachers](https://emkay.ai/teachers/).
 | [ovos-gui-web](https://github.com/emkay-voice/ovos-gui-web) | the screen: a web-native GUI-1 client – the face, speech bubbles, the skills' pages, the media player – with faces as packs; Emkay's only screen, and it works on any OpenVoiceOS ([demo](https://emkay.ai/ovos-gui-web/), alpha) |
 | [ovos-gui-tui](https://github.com/emkay-voice/ovos-gui-tui) | the screen in a terminal: a GUI-1 client with the face in half blocks – Emkay's and the Mark 1's – and its speech bubbles, kept simple as a reference for GUI-1; works on any OpenVoiceOS |
 | [visage-web](https://github.com/emkay-voice/visage-web) | [ovos-gui-visage](https://github.com/OscillateLabsLLC/ovos-gui-visage)'s web build – an upstream commit plus our open pull requests, built and released; Emkay's screen until December 2026, when ovos-gui-web took over |
+| [nugget](https://github.com/emkay-voice/nugget) | OVOS Klondike Nugget – a paper about OpenVoiceOS: new skills and plugins, changes you may notice, and what moved on the channels. emkay.ai/nugget |
 
 ### The manual and the design
 
@@ -281,6 +282,7 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-PHAL-plugin-netpolicy](https://github.com/emkay-voice/ovos-PHAL-plugin-netpolicy) | per-service network policy – direct or blocked per service, and local only (first alpha) |
 | [ovos-build-buddy-plugin-lego](https://github.com/emkay-voice/ovos-build-buddy-plugin-lego), [-ikea](https://github.com/emkay-voice/ovos-build-buddy-plugin-ikea) | building instructions for ovos-skill-build-buddy, from the makers' own sites (alpha) |
 | [bricks-data](https://github.com/emkay-voice/bricks-data) | LEGO® set and part data from Rebrickable, rebuilt every week as small files a device fetches one at a time |
+| [ovos-audio-transformer-plugin-noise-level](https://github.com/emkay-voice/ovos-audio-transformer-plugin-noise-level) | OpenVoiceOS audio transformer: how loud is it in the room, in decibels, and is it louder than it should be? Only loudness is measured, nothing recorded or sent |
 
 ### OVOS skills
 
@@ -314,6 +316,8 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-skill-build-buddy](https://github.com/emkay-voice/ovos-skill-build-buddy) | turns the pages of picture instructions by voice while your hands are busy, and remembers where you got to – LEGO® and IKEA are plugins (alpha) |
 | [ovos-skill-nato-alphabet](https://github.com/emkay-voice/ovos-skill-nato-alphabet) | spells words with the NATO alphabet – Alpha, Bravo, Charlie… |
 | [ovos-skill-morse-code](https://github.com/emkay-voice/ovos-skill-morse-code) | text to and from Morse code, played as beeps |
+| [ovos-skill-inside-voice](https://github.com/emkay-voice/ovos-skill-inside-voice) | how loud are we? Ask how many decibels it is, or let it keep an eye on the noise - in a class, or at home in the evening - and say kindly when we should keep it down a little |
+| [ovos-skill-my-music](https://github.com/emkay-voice/ovos-skill-my-music) | "Play some music" plays music you like: your styles and artists, and else more of what was played last. For Emkay and any OpenVoiceOS |
 
 ### Teachers
 
