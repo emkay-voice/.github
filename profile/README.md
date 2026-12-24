@@ -149,6 +149,7 @@ and [the teachers](https://emkay.ai/teachers/).
 | [ovos-gui-tui](https://github.com/emkay-voice/ovos-gui-tui) | the screen in a terminal: a GUI-1 client with the face in half blocks – Emkay's and the Mark 1's – and its speech bubbles, kept simple as a reference for GUI-1; works on any OpenVoiceOS |
 | [visage-web](https://github.com/emkay-voice/visage-web) | [ovos-gui-visage](https://github.com/OscillateLabsLLC/ovos-gui-visage)'s web build – an upstream commit plus our open pull requests, built and released; Emkay's screen until December 2026, when ovos-gui-web took over |
 | [nugget](https://github.com/emkay-voice/nugget) | OVOS Klondike Nugget – a paper about OpenVoiceOS: new skills and plugins, changes you may notice, and what moved on the channels. emkay.ai/nugget |
+| [news](https://github.com/emkay-voice/news) | Emkay Out Loud – the news about Emkay, hosted by Emkay itself: what your voice assistant learned this month, and what to say to try it. In the making |
 
 ### The manual and the design
 
@@ -283,6 +284,7 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-build-buddy-plugin-lego](https://github.com/emkay-voice/ovos-build-buddy-plugin-lego), [-ikea](https://github.com/emkay-voice/ovos-build-buddy-plugin-ikea) | building instructions for ovos-skill-build-buddy, from the makers' own sites (alpha) |
 | [bricks-data](https://github.com/emkay-voice/bricks-data) | LEGO® set and part data from Rebrickable, rebuilt every week as small files a device fetches one at a time |
 | [ovos-audio-transformer-plugin-noise-level](https://github.com/emkay-voice/ovos-audio-transformer-plugin-noise-level) | OpenVoiceOS audio transformer: how loud is it in the room, in decibels, and is it louder than it should be? Only loudness is measured, nothing recorded or sent |
+| [ovos-PHAL-plugin-esphome](https://github.com/emkay-voice/ovos-PHAL-plugin-esphome) | OpenVoiceOS as an ESPHome device in Home Assistant: found by itself, no integration to install |
 
 ### OVOS skills
 
