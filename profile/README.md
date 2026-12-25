@@ -285,6 +285,8 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [bricks-data](https://github.com/emkay-voice/bricks-data) | LEGO® set and part data from Rebrickable, rebuilt every week as small files a device fetches one at a time |
 | [ovos-audio-transformer-plugin-noise-level](https://github.com/emkay-voice/ovos-audio-transformer-plugin-noise-level) | OpenVoiceOS audio transformer: how loud is it in the room, in decibels, and is it louder than it should be? Only loudness is measured, nothing recorded or sent |
 | [ovos-PHAL-plugin-esphome](https://github.com/emkay-voice/ovos-PHAL-plugin-esphome) | OpenVoiceOS as an ESPHome device in Home Assistant: found by itself, no integration to install |
+| [ovos-guide](https://github.com/emkay-voice/ovos-guide) | guides to the OVOS Universe – free books about OpenVoiceOS, for nerds, half-nerds and mini-nerds, with examples you can try in your browser. Drafts |
+| [ovos-sentence](https://github.com/emkay-voice/ovos-sentence) | what was in a sentence? Takes it apart with OpenVoiceOS' own parsers – the wish, the numbers, the time and what was left over – and builds the answer in another language |
 
 ### OVOS skills
 
