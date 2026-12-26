@@ -150,6 +150,7 @@ and [the teachers](https://emkay.ai/teachers/).
 | [visage-web](https://github.com/emkay-voice/visage-web) | [ovos-gui-visage](https://github.com/OscillateLabsLLC/ovos-gui-visage)'s web build – an upstream commit plus our open pull requests, built and released; Emkay's screen until December 2026, when ovos-gui-web took over |
 | [nugget](https://github.com/emkay-voice/nugget) | OVOS Klondike Nugget – a paper about OpenVoiceOS: new skills and plugins, changes you may notice, and what moved on the channels. emkay.ai/nugget |
 | [news](https://github.com/emkay-voice/news) | Emkay Out Loud – the news about Emkay, hosted by Emkay itself: what your voice assistant learned this month, and what to say to try it. In the making |
+| [books](https://github.com/emkay-voice/books) | books.emkay.ai – the short address of the books about OpenVoiceOS and Emkay |
 
 ### The manual and the design
 
