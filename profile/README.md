@@ -288,6 +288,24 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-PHAL-plugin-esphome](https://github.com/emkay-voice/ovos-PHAL-plugin-esphome) | OpenVoiceOS as an ESPHome device in Home Assistant: found by itself, no integration to install |
 | [ovos-guide](https://github.com/emkay-voice/ovos-guide) | guides to the OVOS Universe – free books about OpenVoiceOS, for nerds, half-nerds and mini-nerds, with examples you can try in your browser. Drafts |
 | [ovos-sentence](https://github.com/emkay-voice/ovos-sentence) | what was in a sentence? Takes it apart with OpenVoiceOS' own parsers – the wish, the numbers, the time and what was left over – and builds the answer in another language |
+| [ovos-broadcast-guide](https://github.com/emkay-voice/ovos-broadcast-guide) | programme guides for OpenVoiceOS skills: read XMLTV, find what is on and when. Shared by the television and the radio skill |
+| [ovos-media-output-plugin-kodi](https://github.com/emkay-voice/ovos-media-output-plugin-kodi) | kodi as one of the house's screens and speakers for OpenVoiceOS: films, streams and music on a Kodi in a room, found on the network. Made for Emkay Home, works on any OpenVoiceOS |
+| [ovos-people-plugin](https://github.com/emkay-voice/ovos-people-plugin) | knows who is talking to OpenVoiceOS and how sure it is, for a device everybody shares |
+| [ovos-radio-provider-camara](https://github.com/emkay-voice/ovos-radio-provider-camara) | rádio Câmara (Brazil's Chamber of Deputies) for ovos-skill-radio, with its week of programmes. Off until you have read its terms and turn it on |
+| [ovos-radio-provider-dr](https://github.com/emkay-voice/ovos-radio-provider-dr) | danmarks Radio for ovos-skill-radio: P1 to P8 with their programmes. Off until you have read DR's terms and turn it on. Not made by DR |
+| [ovos-radio-provider-ebc](https://github.com/emkay-voice/ovos-radio-provider-ebc) | rádio MEC and Rádio Nacional (EBC, Brazil) for ovos-skill-radio, with a week of programmes. Off until you have read its terms and turn it on |
+| [ovos-radio-provider-freeview](https://github.com/emkay-voice/ovos-radio-provider-freeview) | freeview-EPG for ovos-skill-radio: programmes for the British and Irish radio stations you add. Off until you have read its terms and turn it on |
+| [ovos-radio-provider-fro](https://github.com/emkay-voice/ovos-radio-provider-fro) | radio FRO (Linz, Austria) for ovos-skill-radio, with its programmes about a week ahead. Off until you have read its terms and turn it on |
+| [ovos-radio-provider-kexp](https://github.com/emkay-voice/ovos-radio-provider-kexp) | KEXP Seattle for ovos-skill-radio: the station with its shows and hosts, a week ahead. Off until you have read its terms and turn it on |
+| [ovos-radio-provider-rnz](https://github.com/emkay-voice/ovos-radio-provider-rnz) | RNZ for ovos-skill-radio: RNZ National and RNZ Concert with a week of programmes. Off until you have read its terms and turn it on |
+| [ovos-tv-provider-archive](https://github.com/emkay-voice/ovos-tv-provider-archive) | old television for ovos-skill-tv, from the Internet Archive: cartoons, space, trains, silent comedy and the first films ever made |
+| [ovos-tv-provider-dk-regions](https://github.com/emkay-voice/ovos-tv-provider-dk-regions) | danish regional television, live, for ovos-skill-tv: TV 2 Fyn, TV2 Bornholm, TV 2 Kosmopol, tvSyd and TV2 Østjylland. Off until you have read the terms and turn it on |
+| [ovos-tv-provider-dr](https://github.com/emkay-voice/ovos-tv-provider-dr) | DR1, DR2 and DR Ramasjang, live and in Denmark, for ovos-skill-tv. Off until you have read DR's terms and turn it on. Not made by DR |
+| [ovos-tv-provider-peertube](https://github.com/emkay-voice/ovos-tv-provider-peertube) | follow channels and playlists on any PeerTube server as television channels, for ovos-skill-tv, in the server's own player |
+| [ovos-tv-provider-public](https://github.com/emkay-voice/ovos-tv-provider-public) | the United Nations' and the European Union's own television, for ovos-skill-tv |
+| [ovos-tv-provider-twitch](https://github.com/emkay-voice/ovos-tv-provider-twitch) | follow Twitch channels as television channels, live, for ovos-skill-tv, in Twitch's own player. Off until you have read Twitch's conditions and turn it on |
+| [ovos-tv-provider-youtube](https://github.com/emkay-voice/ovos-tv-provider-youtube) | follow YouTube channels as television channels, for ovos-skill-tv: the newest videos one after the other, in YouTube's own player |
+| [ovos-video-plugin-browser](https://github.com/emkay-voice/ovos-video-plugin-browser) | OpenVoiceOS video player: shows videos on the screen in a browser, and stations' own players that are web pages, for ovos-media |
 
 ### OVOS skills
 
@@ -323,6 +341,9 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-skill-morse-code](https://github.com/emkay-voice/ovos-skill-morse-code) | text to and from Morse code, played as beeps |
 | [ovos-skill-inside-voice](https://github.com/emkay-voice/ovos-skill-inside-voice) | how loud are we? Ask how many decibels it is, or let it keep an eye on the noise - in a class, or at home in the evening - and say kindly when we should keep it down a little |
 | [ovos-skill-my-music](https://github.com/emkay-voice/ovos-skill-my-music) | "Play some music" plays music you like: your styles and artists, and else more of what was played last. For Emkay and any OpenVoiceOS |
+| [ovos-skill-kitchen-basics](https://github.com/emkay-voice/ovos-skill-kitchen-basics) | the plain, everyday recipes, what goes in them, and what to use instead when something is missing |
+| [ovos-skill-radio](https://github.com/emkay-voice/ovos-skill-radio) | a radio guide you can ask: what is on, when and on which station, and hear it |
+| [ovos-skill-tv](https://github.com/emkay-voice/ovos-skill-tv) | a television for channels from providers you install or add yourself, and a TV guide you can ask |
 
 ### Teachers
 
@@ -367,6 +388,7 @@ Emkay as a coach: it talks you through it, shows it on the screen and – where 
 | [ovos-skill-geometry-practice](https://github.com/emkay-voice/ovos-skill-geometry-practice) | shapes, area, perimeter and Pythagoras – quizzes and lessons with the figures on the screen |
 | [ovos-skill-science-practice](https://github.com/emkay-voice/ovos-skill-science-practice) | science by voice – the periodic table, the planets, physical constants, atoms, electricity, density, sound, motion, energy and temperature: ask a fact, let Emkay teach you, then a quiz on just that; offline, in all of Emkay's languages |
 | [ovos-skill-trivia-quiz](https://github.com/emkay-voice/ovos-skill-trivia-quiz) | a general-knowledge game – ten questions about art, books, music, geography, nature, everyday things and Emkay itself, three options each; offline, in all of Emkay's languages |
+| [ovos-skill-cooking-practice](https://github.com/emkay-voice/ovos-skill-cooking-practice) | practise everyday food knowledge: what goes in the plain dishes, what yeast does, and what replaces what |
 
 ### Games and adventures
 
