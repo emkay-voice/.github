@@ -151,6 +151,7 @@ and [the teachers](https://emkay.ai/teachers/).
 | [nugget](https://github.com/emkay-voice/nugget) | OVOS Klondike Nugget – a paper about OpenVoiceOS: new skills and plugins, changes you may notice, and what moved on the channels. emkay.ai/nugget |
 | [news](https://github.com/emkay-voice/news) | Emkay Out Loud – the news about Emkay, hosted by Emkay itself: what your voice assistant learned this month, and what to say to try it. In the making |
 | [books](https://github.com/emkay-voice/books) | books.emkay.ai – the short address of the books about OpenVoiceOS and Emkay |
+| [channel-watch](https://github.com/emkay-voice/channel-watch) | every night: do all the channels in Emkay's television and radio sources still send? |
 
 ### The manual and the design
 
@@ -306,6 +307,18 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-tv-provider-twitch](https://github.com/emkay-voice/ovos-tv-provider-twitch) | follow Twitch channels as television channels, live, for ovos-skill-tv, in Twitch's own player. Off until you have read Twitch's conditions and turn it on |
 | [ovos-tv-provider-youtube](https://github.com/emkay-voice/ovos-tv-provider-youtube) | follow YouTube channels as television channels, for ovos-skill-tv: the newest videos one after the other, in YouTube's own player |
 | [ovos-video-plugin-browser](https://github.com/emkay-voice/ovos-video-plugin-browser) | OpenVoiceOS video player: shows videos on the screen in a browser, and stations' own players that are web pages, for ovos-media |
+| [ovos-media-provider-radio](https://github.com/emkay-voice/ovos-media-provider-radio) | "Play P1": radio stations by their name, for OpenVoiceOS' media player. The stations come from small providers, one for each source, and from you |
+| [ovos-media-provider-tv](https://github.com/emkay-voice/ovos-media-provider-tv) | "Play France 24": television channels and films by their name, for OpenVoiceOS' media player. The channels come from small providers, one for each source, and from you. Made for Emkay, works on any OpenVoiceOS with a screen |
+| [ovos-radio-provider-abc](https://github.com/emkay-voice/ovos-radio-provider-abc) | ABC, Australia's public radio, for ovos-skill-radio: Radio National, triple j, Classic, NewsRadio and the local stations with their programmes, and recordings. Off until you have read its terms and turn it on |
+| [ovos-radio-provider-err](https://github.com/emkay-voice/ovos-radio-provider-err) | ERR, Estonia's public radio, for ovos-skill-radio: Vikerraadio, Raadio 2, Klassikaraadio, Raadio 4 and Raadio Tallinn with their programmes, and recordings. Off until you have read its terms and turn it on |
+| [ovos-radio-provider-freie-radios](https://github.com/emkay-voice/ovos-radio-provider-freie-radios) | free radios in Austria for ovos-skill-radio: AGORA and CR 94.4 with their programmes, and recordings. Off until you have read about it and turn it on |
+| [ovos-radio-provider-romania](https://github.com/emkay-voice/ovos-radio-provider-romania) | radio România, Romania's public radio, for ovos-media-provider-radio: Actualități with its programmes, Cultural, Muzical, Antena Satelor and more. Off until you have read its terms and turn it on |
+| [ovos-radio-provider-rtbf](https://github.com/emkay-voice/ovos-radio-provider-rtbf) | RTBF, Belgium's French-language public radio, for ovos-skill-radio: La Première, VivaCité, Musiq3, Classic 21 and Tipik with their programmes. Off until you have read its terms and turn it on |
+| [ovos-radio-provider-rts](https://github.com/emkay-voice/ovos-radio-provider-rts) | RTS, French-speaking Switzerland's public radio, for ovos-skill-radio: RTS Première, Espace 2, Couleur 3 and Option Musique with today's programmes. Off until you have read its terms and turn it on |
+| [ovos-radio-provider-vatican](https://github.com/emkay-voice/ovos-radio-provider-vatican) | vatican Radio in fourteen languages, for ovos-media-provider-radio, with its programmes. Off until you have read its terms and turn it on |
+| [ovos-tv-provider-ebc](https://github.com/emkay-voice/ovos-tv-provider-ebc) | TV Brasil, Canal Gov and Canal Educação, live, for ovos-media-provider-tv. Off until you have read EBC's terms and turn it on. Not made by EBC |
+| [ovos-tv-provider-parliaments](https://github.com/emkay-voice/ovos-tv-provider-parliaments) | the television of eight parliaments, live, for ovos-media-provider-tv. Off until you have read their terms and turn it on |
+| [ovos-tv-provider-voa](https://github.com/emkay-voice/ovos-tv-provider-voa) | voice of America's television, live, for ovos-media-provider-tv. Says who is behind it, and is off until you have read that and turn it on. Not made by VOA |
 
 ### OVOS skills
 
