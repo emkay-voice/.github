@@ -147,11 +147,11 @@ and [the teachers](https://emkay.ai/teachers/).
 | [media](https://github.com/emkay-voice/media) | Emkay's videos and recordings – the promo film, demos and Emkay's songs – and how they are made ([emkay.ai/media](https://emkay.ai/media/)) |
 | [ovos-gui-web](https://github.com/emkay-voice/ovos-gui-web) | the screen: a web-native GUI-1 client – the face, speech bubbles, the skills' pages, the media player – with faces as packs; Emkay's only screen, and it works on any OpenVoiceOS ([demo](https://emkay.ai/ovos-gui-web/), alpha) |
 | [ovos-gui-tui](https://github.com/emkay-voice/ovos-gui-tui) | the screen in a terminal: a GUI-1 client with the face in half blocks – Emkay's and the Mark 1's – and its speech bubbles, kept simple as a reference for GUI-1; works on any OpenVoiceOS |
-| [visage-web](https://github.com/emkay-voice/visage-web) | [ovos-gui-visage](https://github.com/OscillateLabsLLC/ovos-gui-visage)'s web build – an upstream commit plus our open pull requests, built and released; Emkay's screen until December 2026, when ovos-gui-web took over |
 | [nugget](https://github.com/emkay-voice/nugget) | OVOS Klondike Nugget – a paper about OpenVoiceOS: new skills and plugins, changes you may notice, and what moved on the channels. emkay.ai/nugget |
 | [news](https://github.com/emkay-voice/news) | Emkay Out Loud – the news about Emkay, hosted by Emkay itself: what your voice assistant learned this month, and what to say to try it. In the making |
 | [books](https://github.com/emkay-voice/books) | books.emkay.ai – the short address of the books about OpenVoiceOS and Emkay |
 | [channel-watch](https://github.com/emkay-voice/channel-watch) | every night: do all the channels in Emkay's television and radio sources still send? |
+| [profiles](https://github.com/emkay-voice/profiles) | ready-made Emkays for a purpose – demos, the teachers at each level, kiosks – started with one link. emkay.ai/profiles |
 
 ### The manual and the design
 
