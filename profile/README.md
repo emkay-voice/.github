@@ -358,6 +358,7 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-skill-radio](https://github.com/emkay-voice/ovos-skill-radio) | a radio guide you can ask: what is on, when and on which station, and hear it |
 | [ovos-skill-tv](https://github.com/emkay-voice/ovos-skill-tv) | a television for channels from providers you install or add yourself, and a TV guide you can ask |
 | [ovos-skill-emkay-out-loud](https://github.com/emkay-voice/ovos-skill-emkay-out-loud) | reads Emkay Out Loud, the magazine about Emkay, aloud and shows its pictures |
+| [ovos-skill-funny-faces](https://github.com/emkay-voice/ovos-skill-funny-faces) | the face on the screen shows its faces, one at a time, with a dry remark for each, and a game of guessing them |
 
 ### Teachers
 
