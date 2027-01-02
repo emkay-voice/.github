@@ -152,6 +152,7 @@ and [the teachers](https://emkay.ai/teachers/).
 | [books](https://github.com/emkay-voice/books) | books.emkay.ai – the short address of the books about OpenVoiceOS and Emkay |
 | [channel-watch](https://github.com/emkay-voice/channel-watch) | every night: do all the channels in Emkay's television and radio sources still send? |
 | [profiles](https://github.com/emkay-voice/profiles) | ready-made Emkays for a purpose – demos, the teachers at each level, kiosks – started with one link. emkay.ai/profiles |
+| [test](https://github.com/emkay-voice/test) | Emkay's test builds: the newest of each open pull request, on test.emkay.ai |
 
 ### The manual and the design
 
@@ -359,6 +360,7 @@ Written in Python, each in all of Emkay's languages – start from one in *Emkay
 | [ovos-skill-tv](https://github.com/emkay-voice/ovos-skill-tv) | a television for channels from providers you install or add yourself, and a TV guide you can ask |
 | [ovos-skill-emkay-out-loud](https://github.com/emkay-voice/ovos-skill-emkay-out-loud) | reads Emkay Out Loud, the magazine about Emkay, aloud and shows its pictures |
 | [ovos-skill-funny-faces](https://github.com/emkay-voice/ovos-skill-funny-faces) | the face on the screen shows its faces, one at a time, with a dry remark for each, and a game of guessing them |
+| [ovos-skill-shopkeeper](https://github.com/emkay-voice/ovos-skill-shopkeeper) | order at a drive-in by talking, as with a person - a demo of a whole conversation in OpenVoiceOS, with pictures |
 
 ### Teachers
 
